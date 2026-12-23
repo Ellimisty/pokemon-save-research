@@ -1,0 +1,43 @@
+{
+  "source_repository": "https://github.com/JagDogger2525/Game-Saves",
+  "downloaded": "2026-12-22",
+  "notes": "Raw battery-save (.sav) files, each exactly 32768 bytes. Red/Blue and Gold/Silver formats are not distinguishable from save data alone; filenames identify the intended game here.",
+  "files": {
+    "blue.sav": {
+      "size": 32768,
+      "sha256": "2680f328370c3c6a21c66d889bf019f4af0a1107dcae7d5c25dbbbde1aef1af9",
+      "source_path": "home/pi/RetroPie/roms/gb/English/Pokemon - Blue Version.sav",
+      "raw_url": "https://raw.githubusercontent.com/JagDogger2525/Game-Saves/HEAD/home/pi/RetroPie/roms/gb/English/Pokemon%20-%20Blue%20Version.sav"
+    },
+    "crystal.sav": {
+      "size": 32768,
+      "sha256": "e646a804d72a36cfd570344a1e22c7724800e2ffd7df16665b1dd9613a24eafb",
+      "source_path": "home/pi/RetroPie/roms/gbc/English/Pokemon - Crystal Version [Boy].sav",
+      "raw_url": "https://raw.githubusercontent.com/JagDogger2525/Game-Saves/HEAD/home/pi/RetroPie/roms/gbc/English/Pokemon%20-%20Crystal%20Version%20%5BBoy%5D.sav"
+    },
+    "gold.sav": {
+      "size": 32768,
+      "sha256": "dfa9d8339d40a5b4c47a5ccb7f59f42a2d4b2b83dfbfa71f51d73b5bf2a379a3",
+      "source_path": "home/pi/RetroPie/roms/gbc/English/Pokemon - Gold Version.sav",
+      "raw_url": "https://raw.githubusercontent.com/JagDogger2525/Game-Saves/HEAD/home/pi/RetroPie/roms/gbc/English/Pokemon%20-%20Gold%20Version.sav"
+    },
+    "red.sav": {
+      "size": 32768,
+      "sha256": "189b5f6f118a018bd7ab5910c18045722b446f88d3bb059b36175f2b1ba28c3e",
+      "source_path": "home/pi/RetroPie/roms/gb/English/Pokemon - Red Version.sav",
+      "raw_url": "https://raw.githubusercontent.com/JagDogger2525/Game-Saves/HEAD/home/pi/RetroPie/roms/gb/English/Pokemon%20-%20Red%20Version.sav"
+    },
+    "silver.sav": {
+      "size": 32768,
+      "sha256": "d30ceed7a7bf2851aa036aa2b7a6cfb9b937e7936b6cead6c21397708a3d60c5",
+      "source_path": "home/pi/RetroPie/roms/gbc/English/Pokemon - Silver Version.sav",
+      "raw_url": "https://raw.githubusercontent.com/JagDogger2525/Game-Saves/HEAD/home/pi/RetroPie/roms/gbc/English/Pokemon%20-%20Silver%20Version.sav"
+    },
+    "yellow.sav": {
+      "size": 32768,
+      "sha256": "677f09b83e639a33d3ac269756f845f62c488c6d67d6db42883c1524ec842a83",
+      "source_path": "home/pi/RetroPie/roms/gb/English/Pokemon - Yellow Version - Special Pikachu Edition.sav",
+      "raw_url": "https://raw.githubusercontent.com/JagDogger2525/Game-Saves/HEAD/home/pi/RetroPie/roms/gb/English/Pokemon%20-%20Yellow%20Version%20-%20Special%20Pikachu%20Edition.sav"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "template": "red.sav",
+  "story": "post_surge",
+  "trainer": {"name": "DEVIN", "rival_name": "GARY", "money": 8500},
+  "party": [
+    {"species": "ivysaur", "level": 24, "moves": ["RAZOR_LEAF", "TACKLE", "GROWL"]},
+    {"species": "pikachu", "level": 22},
+    {"species": "nidoran_m", "level": 20}
+  ],
+  "progression": {"starter": "bulbasaur"},
+  "position": {"map": 5, "x": 10, "y": 12}
+}

@@ -1,0 +1,12 @@
+{
+  "template": "yellow.sav",
+  "story": "champion",
+  "trainer": {"name": "YELLOW", "money": 500000},
+  "party": [
+    {"species": "pikachu", "level": 81, "moves": ["THUNDERBOLT", "QUICK_ATTACK", "THUNDER", "SLAM"], "nickname": "PIKA"},
+    {"species": "charizard", "level": 75},
+    {"species": "venusaur", "level": 75},
+    {"species": "blastoise", "level": 75}
+  ],
+  "position": {"map": 0, "x": 6, "y": 8}
+}

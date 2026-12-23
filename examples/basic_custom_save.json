@@ -1,0 +1,32 @@
+{
+  "template": "red.sav",
+  "trainer": {
+    "name": "DEVIN",
+    "rival_name": "GARY",
+    "id": 31415,
+    "money": 123456,
+    "coins": 777,
+    "badges": [0, 1, 2, 3, 4, 5, 6, 7],
+    "playtime": {"hours": 42, "minutes": 13, "seconds": 37}
+  },
+  "pokedex": {"owned": [1, 4, 7, 25, 150], "seen": [1, 2, 3, 4, 5, 6, 7, 8, 9, 25, 150, 151]},
+  "bag": [["MASTER_BALL", 1], ["RARE_CANDY", 42], ["POKEDEX", 1]],
+  "pc": [["HM01", 1], ["TM01", 3]],
+  "party": [
+    {"species": "charizard", "level": 67, "moves": ["FLAMETHROWER", "FLY", "SLASH", "EARTHQUAKE"],
+     "dvs": {"attack": 15, "defense": 15, "speed": 15, "special": 15}, "nickname": "ZARD"},
+    {"species": "snorlax", "level": 100, "moves": ["BODY_SLAM", "REST", "HYPER_BEAM"],
+     "evs": {"hp": 65535, "attack": 65535}},
+    {"species": 150, "level": 70}
+  ],
+  "boxes": {
+    "1": [{"species": "bulbasaur", "level": 5}, {"species": "mew", "level": 5, "moves": ["POUND"]}],
+    "7": [{"species": "pikachu", "level": 25, "nickname": "SPARKY"}]
+  },
+  "position": {"map": 0, "x": 5, "y": 6},
+  "progression": {
+    "towns": [0, 1, 2],
+    "starter": "charmander"
+  },
+  "pikachu_friendship": 200
+}
