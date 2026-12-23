@@ -101,3 +101,13 @@ National order 1–251 matches Gen 2, then **25 unused slots (252–276)**, then
 Hoenn species at 277–411 (Treecko 277 … Deoxys 410, Chimecho 411).  The
 species field is the index number, not the National Dex number.
 `species_names_gen3.json` maps index → name with empty strings in the gap.
+
+## Item quantity encryption (found during builder work)
+
+Bag item quantities (all five pockets: items, key items, pokeballs, TM/HM,
+berries) are XOR-encrypted with the same encryption key used for money —
+`quantity ^ (key & 0xFFFF)` — in Emerald and FireRed/LeafGreen.  **PC item
+quantities are NOT encrypted**, and Ruby/Sapphire encrypts nothing.  Confirmed
+against `pokeemerald/src/item.c` (`GetBagItemQuantity` applies the key,
+`GetPCItemQuantity` does not) and validated against real saves: raw bag
+quantities decode as garbage (~29000+) while decrypted values are sane.
