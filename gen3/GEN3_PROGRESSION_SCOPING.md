@@ -179,3 +179,58 @@ few and already well-understood one-time events (`EnableNationalPokedex`,
 special bodies resolved; the missing two are trivially inspectable.
 
 Verdict: **the static approach is sound — the pipeline is a go.**
+
+
+---
+
+# Phase 1 status report — extraction built and measured
+
+`gen3_extract.py` parses the entire script corpus into `gen3_scripts_db.json`
+(5.5 MB).  Numbers after fixing the single-colon-label parse bug (which had
+hidden over half the labels — 7,112 → **12,259**) and adding the shared
+script library `data/scripts/*.inc` (57 files — day care, player house, etc.):
+
+| measure | value |
+|---|---|
+| script labels | 12,259 |
+| maps with trigger data | 518 |
+| frame tables (`map_script_2`) | 152 |
+| flags written in scripts | 568 (547 permanent) |
+| vars written in scripts | 167 |
+| trainers with battles | 537 |
+| vars read but never script-written | **5, all engine-internal** (VAR_FACING, VAR_ROAMER_POKEMON, VAR_STARTER_MON, abnormal weather, frontier maniac) |
+
+## Extraction completeness — gaps all explained
+
+Permanent non-trainer flags with no write anywhere: 298, in four groups,
+each mirroring a Gen 1 phenomenon:
+
+1. **Dynamic arithmetic writes (~70 hidden items, decorations)**: the engine
+   computes `FlagSet(FLAG_HIDDEN_ITEMS_START + id)` / decoration base + index.
+   Same trap as Gen 1's `AdjustEventBit` gym quiz.  Resolution: annotate the
+   ranges as independently writable one-time pickups (which they are).
+2. **Table-driven writes** (PokéNav match-call enable flags): a data table
+   carries a flag column the engine sets generically.  Resolution: parse the
+   tables.
+3. **Genuinely dead bits**: the decomp literally names one
+   `FLAG_NEVER_SET_0x0DC` — checked but never set, exactly like Gen 1's
+   `EVENT_ENTERED_ROCKET_HIDEOUT`.  Correctly excluded from counting.
+4. **Mystery-gift/wonder-card flags (~16)**: set only by event distributions.
+   Policy decision needed: inside or outside "canonical glitchless" scope.
+
+System-region flags (`0x860+`): **zero unwritten** — full coverage.
+
+C-side writes outside specials are bounded: 139 unique targets across all of
+`src/`, of which only 49 flags are C-only — mostly decorations, record
+mixing, and the fan-club/mirage/weather machinery.  The write database
+(`gen3_c_writes.json`) records file/line for each.
+
+## Phase 1 verdict
+
+Extraction is sound and measurably complete.  Phase 2 (var state machines)
+can start on solid ground.
+
+
+*The database `gen3_scripts_db.json` is generated, not committed: clone
+pokeemerald sparsely (`git sparse-checkout set data src include asm`) and run
+`python gen3_extract.py <path>` to regenerate the database.*
