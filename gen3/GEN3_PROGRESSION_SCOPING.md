@@ -231,6 +231,53 @@ Extraction is sound and measurably complete.  Phase 2 (var state machines)
 can start on solid ground.
 
 
-*The database `gen3_scripts_db.json` is generated, not committed: clone
-pokeemerald sparsely (`git sparse-checkout set data src include asm`) and run
-`python gen3_extract.py <path>` to regenerate the database.*
+---
+
+# Phase 2 status report — var state machines extracted and validated
+
+`gen3_var_machines.py` classifies all 172 permanent vars written anywhere
+(scripts + C).  Landscape:
+
+| class | count | meaning |
+|---|---|---|
+| state_machine | 54 | pure-constant-set, multi-value `*_STATE` milestone vars — the story skeleton |
+| simple_persistent | 38 | pure-set, 1–2 values |
+| complex | 51 | copies/arithmetic present (need case-by-case review in Phase 3) |
+| counter_engine | 14 | per-step engine counters (phone-call timing, friendship) — functional, not progression |
+| derived_gfx | 13 | object graphics ids, recomputed every map load — derived |
+| ephemeral | 2 | link/contest state |
+
+## Validation (both axes pass for Emerald)
+
+- **Machine-readable trigger consistency: 0 mismatches.**  Every frame-table
+  and coord-event trigger value is inside the extracted constant set of its
+  var — after merging C-side writes.  (Before the merge there were exactly
+  two gaps, both real: `VAR_RUSTURF_TUNNEL_STATE` 4/5 and
+  `VAR_LILYCOVE_FAN_CLUB_STATE` 1 are written by `VarSet` inside specials —
+  confirming the C-merge is load-bearing.)
+- **Real saves**: every non-counter var value in `emerald.sav` lies inside
+  its extracted value set.  (The FRLG saves mismatch because they run a
+  different script corpus — expected; FRLG gets its own extraction later.)
+- Comment-documented state descriptions (7 blocks exist corpus-wide) match
+  extracted values exactly.
+
+## First counting numbers
+
+The 54 state machines alone yield **10^30.7** raw value combinations before
+constraints — compare Gen 1's script bytes at ~10^5 post-quiescence.  The
+var side of Gen 3 progression is intrinsically much larger.  Value sets are
+small (mostly 2–4 states; max 9 for `VAR_GLASS_WORKSHOP_STATE`), and the
+ordering/mutex constraints of Phases 3–4 will cut deeply, but the raw
+product makes clear the count will be dominated as before by optional
+independent state (trainer flags, hidden items) rather than the story spine.
+
+## Phase 3 preview — the hard one
+
+The derivation analysis: most `FLAG_HIDE_*` NPC-visibility flags and the
+`VAR_OBJ_GFX_*` vars are rewritten every map load in OnTransition scripts as
+a *function of var state* — they are derived, not independent.  Counting
+them as independent would overcount massively.  Conversely some hide flags
+are genuinely persistent.  Classification rule to implement: a flag/var is
+derived if every write to it is dominated by OnTransition execution — which
+requires the call-graph reachability analysis of which scripts run at load
+vs. at player initiative.

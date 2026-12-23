@@ -1,0 +1,3378 @@
+{
+ "vars": {
+  "VAR_OBJ_GFX_ID_1": {
+   "index": 16401,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleArenaBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleDomeBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleDomeBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    },
+    {
+     "script": "FallarborTown_BattleTentBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "FallarborTown_BattleTentBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "SlateportCity_BattleTentBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "SlateportCity_BattleTentBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "SouthernIsland_Interior_EventScript_SetUpLatios",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_LATIOS"
+    },
+    {
+     "script": "SouthernIsland_Interior_EventScript_SetUpLatias",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_LATIAS"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattlePikeRoomNormal_EventScript_InitRoomObjects",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_LINK_RECEPTIONIST"
+    },
+    {
+     "script": "C:battle_pike.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_DUSCLOPS"
+    },
+    {
+     "script": "C:battle_pike.c",
+     "note": "dynamic VarSet objGfx2"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet trainerObjectGfxId"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet trainerObjectGfxId"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_BOY_1"
+    },
+    {
+     "script": "C:contest_util.c",
+     "note": "dynamic VarSet gContestMons[1].trainerGfxId"
+    },
+    {
+     "script": "C:lilycove_lady.c",
+     "note": "dynamic VarSet sContestLadyMonGfxId[lilycoveLady->contest.category]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_FRONTIER_FACILITY": {
+   "index": 16591,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleArenaLobby_EventScript_Attendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_ARENA"
+    },
+    {
+     "script": "BattleFrontier_BattleDomeLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_DOME"
+    },
+    {
+     "script": "BattleFrontier_BattleDomeLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_DOME"
+    },
+    {
+     "script": "BattleFrontier_BattleFactoryLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_FACTORY"
+    },
+    {
+     "script": "BattleFrontier_BattleFactoryLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_FACTORY"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_PALACE"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_PALACE"
+    },
+    {
+     "script": "BattleFrontier_BattlePikeLobby_EventScript_Attendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_PIKE"
+    },
+    {
+     "script": "BattleFrontier_BattlePyramidLobby_EventScript_Attendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_PYRAMID"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_TOWER"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_TOWER"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_MultisAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_TOWER"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_LinkMultisAttendant",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_TOWER"
+    },
+    {
+     "script": "FallarborTown_BattleTentLobby_EventScript_TryEnterChallenge",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_ARENA"
+    },
+    {
+     "script": "SlateportCity_BattleTentLobby_EventScript_TryEnterChallenge",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_FACTORY"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentLobby_EventScript_TryEnterChallenge",
+     "note": "nonliteral setvar value FRONTIER_FACILITY_PALACE"
+    },
+    {
+     "script": "CableClub_EventScript_UnionRoomAttendant",
+     "note": "nonliteral setvar value FACILITY_UNION_ROOM"
+    },
+    {
+     "script": "CableClub_EventScript_DirectCornerAttendant",
+     "note": "nonliteral setvar value FACILITY_MULTI_OR_EREADER"
+    },
+    {
+     "script": "C:script_pokemon_util.c",
+     "note": "dynamic VarSet FACILITY_MULTI_OR_EREADER"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_FRONTIER_BATTLE_MODE": {
+   "index": 16590,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleArenaLobby_EventScript_Attendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattleDomeLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattleDomeLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_DOUBLES"
+    },
+    {
+     "script": "BattleFrontier_BattleFactoryLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattleFactoryLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_DOUBLES"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceLobby_EventScript_SinglesAttendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceLobby_EventScript_DoublesAttendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_DOUBLES"
+    },
+    {
+     "script": "BattleFrontier_BattlePikeLobby_EventScript_Attendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattlePyramidLobby_EventScript_Attendant",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_TryEnterSinglesChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_TryEnterDoublesChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_DOUBLES"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_TryEnterMultisChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_MULTIS"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_TryEnterLinkMultisChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_LINK_MULTIS"
+    },
+    {
+     "script": "BattleFrontier_ScottsHouse_EventScript_CheckGiveSilverShield",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "BattleFrontier_ScottsHouse_EventScript_CheckGiveGoldShield",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "FallarborTown_BattleTentLobby_EventScript_TryEnterChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "SlateportCity_BattleTentLobby_EventScript_TryEnterChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentLobby_EventScript_TryEnterChallenge",
+     "note": "nonliteral setvar value FRONTIER_MODE_SINGLES"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_F": {
+   "index": 16415,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleFactoryBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleFactoryBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerMultiBattleRoom_EventScript_SetObjGfx",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerMultiBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerMultiCorridor_EventScript_SetObjGfx",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerMultiCorridor_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_MAY_NORMAL"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet sSecretBaseOwnerGfxIds[GetSecretBaseOwnerType(VarGet(VAR_CURRENT_SECRET_BASE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_0": {
+   "index": 16400,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattlePalaceBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    },
+    {
+     "script": "BirthIsland_Exterior_OnTransition",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "FallarborTown_BattleTentBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "FallarborTown_BattleTentBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "Route111_EventScript_SetFallingPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "Route111_EventScript_SetFallingPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "SouthernIsland_Interior_EventScript_SetBrendanGfx",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "SouthernIsland_Interior_EventScript_SetMayGfx",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentBattleRoom_EventScript_SetPlayerGfxMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentBattleRoom_EventScript_SetPlayerGfxFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "BattleFrontier_BattlePikeRoomNormal_EventScript_InitRoomObjects",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_LINK_RECEPTIONIST"
+    },
+    {
+     "script": "EventScript_SetupRivalGfxIdFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "EventScript_SetupRivalGfxIdMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "EventScript_SetupRivalGfxIdMale2",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "EventScript_SetupRivalGfxIdFemale2",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "C:apprentice.c",
+     "note": "dynamic VarSet objectEventGfxId"
+    },
+    {
+     "script": "C:apprentice.c",
+     "note": "dynamic VarSet objectEventGfxId"
+    },
+    {
+     "script": "C:apprentice.c",
+     "note": "dynamic VarSet objectEventGfxId"
+    },
+    {
+     "script": "C:apprentice.c",
+     "note": "dynamic VarSet objectEventGfxId"
+    },
+    {
+     "script": "C:battle_pike.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_LINK_RECEPTIONIST"
+    },
+    {
+     "script": "C:battle_pike.c",
+     "note": "dynamic VarSet objGfx1"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet trainerObjectGfxId"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet trainerObjectGfxId"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_BOY_1"
+    },
+    {
+     "script": "C:contest_util.c",
+     "note": "dynamic VarSet gContestMons[0].trainerGfxId"
+    },
+    {
+     "script": "C:frontier_util.c",
+     "note": "dynamic VarSet sFrontierBrainObjEventGfx[facility][0]"
+    },
+    {
+     "script": "C:frontier_util.c",
+     "note": "dynamic VarSet sFrontierBrainObjEventGfx[facility][0]"
+    },
+    {
+     "script": "C:lilycove_lady.c",
+     "note": "dynamic VarSet sLilycoveLadyGfxId[GetLilycoveLadyId("
+    },
+    {
+     "script": "C:mauville_old_man.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_BARD"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_BRAVO_TRAINER_BATTLE_TOWER_ON": {
+   "index": 16572,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_SetBravoTrainerOn",
+     "note": "nonliteral setvar value TRUE"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_SaveBeforeSinglesChallenge",
+     "note": "nonliteral setvar value TRUE"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_SaveBeforeDoublesChallenge",
+     "note": "nonliteral setvar value FALSE"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_SaveBeforeMultisChallenge",
+     "note": "nonliteral setvar value FALSE"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_CableLinkSuccessful",
+     "note": "nonliteral setvar value FALSE"
+    },
+    {
+     "script": "BattleFrontier_BattleTowerLobby_EventScript_WirelessLinkSuccessful",
+     "note": "nonliteral setvar value FALSE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_2": {
+   "index": 16402,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    },
+    {
+     "script": "C:contest_util.c",
+     "note": "dynamic VarSet gContestMons[2].trainerGfxId"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_3": {
+   "index": 16403,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    },
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetPlayerGfxBrendan",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_NORMAL"
+    },
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetPlayerGfxMay",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_NORMAL"
+    },
+    {
+     "script": "EventScript_SetupRivalOnBikeGfxIdFemale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_MAY_MACH_BIKE"
+    },
+    {
+     "script": "EventScript_SetupRivalOnBikeGfxIdMale",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_RIVAL_BRENDAN_MACH_BIKE"
+    },
+    {
+     "script": "C:contest_util.c",
+     "note": "dynamic VarSet gContestMons[3].trainerGfxId"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_4": {
+   "index": 16404,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience1",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_5": {
+   "index": 16405,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience2",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_6": {
+   "index": 16406,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience3",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_7": {
+   "index": 16407,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience4",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_BattleTowerMultiPartnerRoom_EventScript_ChosePartner",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_BOY_1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_FRONTIER_GAMBLER_AMOUNT_BET": {
+   "index": 16434,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "BattleFrontier_Lounge3_EventScript_ChooseBetAmount",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_FRONTIER_GAMBLER_STATE": {
+   "index": 16435,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BattleFrontier_Lounge3_EventScript_PlaceBet",
+     "note": "nonliteral setvar value FRONTIER_GAMBLER_PLACED_BET"
+    },
+    {
+     "script": "BattleFrontier_Lounge3_EventScript_WonChallenge",
+     "note": "nonliteral setvar value FRONTIER_GAMBLER_WAITING"
+    },
+    {
+     "script": "BattleFrontier_Lounge3_EventScript_LostChallenge",
+     "note": "nonliteral setvar value FRONTIER_GAMBLER_WAITING"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet FRONTIER_GAMBLER_WON"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet FRONTIER_GAMBLER_LOST"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_HAS_ENTERED_BATTLE_FRONTIER": {
+   "index": 16592,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_DEOXYS_ROCK_STEP_COUNT": {
+   "index": 16436,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet stepCount"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DEOXYS_ROCK_LEVEL": {
+   "index": 16437,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet rockLevel"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SOOTOPOLIS_CITY_STATE": {
+   "index": 16478,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n_const_values": 6,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "VAR_OBJ_GFX_ID_8": {
+   "index": 16408,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience5",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_9": {
+   "index": 16409,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience6",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_A": {
+   "index": 16410,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "ContestHall_EventScript_SetRandomAudience7",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_BOARD_BRINEY_BOAT_STATE": {
+   "index": 16526,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_BRINEY_LOCATION": {
+   "index": 16534,
+   "const_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 4,
+   "copies": [
+    {
+     "script": "DewfordTown_EventScript_SailToPetalburg",
+     "source": null
+    },
+    {
+     "script": "DewfordTown_EventScript_SailToSlateport",
+     "source": null
+    },
+    {
+     "script": "Route104_EventScript_ArriveInDewford",
+     "source": null
+    },
+    {
+     "script": "Route109_EventScript_DoSailToDewford",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_PETALBURG_GYM_STATE": {
+   "index": 16517,
+   "const_values": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "DewfordTown_Gym_EventScript_BrawlyDefeated",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "LavaridgeTown_Gym_1F_EventScript_FlanneryDefeated",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "MauvilleCity_Gym_EventScript_WattsonDefeated",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "RustboroCity_Gym_EventScript_RoxanneDefeated",
+     "op": "add",
+     "value": "1"
+    }
+   ],
+   "set_only": false,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_ROXANNE_CALL_STEP_COUNTER": {
+   "index": 16628,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_ELITE_4_STATE": {
+   "index": 16540,
+   "const_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 5,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "VAR_SCOTT_STATE": {
+   "index": 16593,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "EverGrandeCity_PokemonCenter_1F_EventScript_Scott",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "FallarborTown_BattleTentLobby_EventScript_Scott",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "LilycoveCity_CoveLilyMotel_2F_EventScript_Scott",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "MauvilleCity_EventScript_DefeatedWally",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "MossdeepCity_EventScript_Scott",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "Route119_EventScript_RivalExitScottArrive",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "Route119_EventScript_ScottWonAtFortreeGymCall",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "RustboroCity_PokemonSchool_EventScript_Scott",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "RustboroCity_PokemonSchool_EventScript_MetScottAfterBadge",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "SlateportCity_EventScript_ScottScene",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "SlateportCity_EventScript_ScottBattleTentScene",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "VerdanturfTown_BattleTentLobby_EventScript_Scott",
+     "op": "add",
+     "value": "1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_CONTEST_HALL_STATE": {
+   "index": 16518,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:contest_util.c",
+     "note": "dynamic VarSet var"
+    }
+   ],
+   "set_only": false,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_FARAWAY_ISLAND_STEP_COUNTER": {
+   "index": 16442,
+   "const_values": [
+    0,
+    65535
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:faraway_island.c",
+     "note": "dynamic VarSet steps"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SCOTT_FORTREE_CALL_STEP_COUNTER": {
+   "index": 16627,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_LITTLEROOT_INTRO_STATE": {
+   "index": 16530,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "n_const_values": 7,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "VAR_LITTLEROOT_HOUSES_STATE_BRENDAN": {
+   "index": 16524,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "n_const_values": 5,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_LITTLEROOT_HOUSES_STATE_MAY": {
+   "index": 16514,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "n_const_values": 5,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    3
+   ]
+  },
+  "VAR_REGICE_STEPS_1": {
+   "index": 16443,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:braille_puzzles.c",
+     "note": "dynamic VarSet val"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_REGICE_STEPS_2": {
+   "index": 16444,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:braille_puzzles.c",
+     "note": "dynamic VarSet val"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_REGICE_STEPS_3": {
+   "index": 16445,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:braille_puzzles.c",
+     "note": "dynamic VarSet val"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_JAGGED_PASS_STATE": {
+   "index": 16584,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_LAVARIDGE_TOWN_STATE": {
+   "index": 16467,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_LILYCOVE_CONTEST_LOBBY_STATE": {
+   "index": 16537,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_CONTEST_TYPE": {
+   "index": 16520,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetNormalContestType",
+     "note": "nonliteral setvar value CONTEST_TYPE_NPC_NORMAL"
+    },
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetSuperContestType",
+     "note": "nonliteral setvar value CONTEST_TYPE_NPC_SUPER"
+    },
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetHyperContestType",
+     "note": "nonliteral setvar value CONTEST_TYPE_NPC_HYPER"
+    },
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetMasterContestType",
+     "note": "nonliteral setvar value CONTEST_TYPE_NPC_MASTER"
+    },
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_StartLinkContest",
+     "note": "nonliteral setvar value CONTEST_TYPE_LINK"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_LILYCOVE_MUSEUM_2F_STATE": {
+   "index": 16532,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [
+    {
+     "script": "LilycoveCity_ContestLobby_EventScript_SetDebug",
+     "source": null
+    },
+    {
+     "script": "LilycoveCity_LilycoveMuseum_2F_EventScript_ShowExhibitHall",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_DEPT_STORE_FLOOR": {
+   "index": 16451,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "LilycoveCity_DepartmentStoreElevator_EventScript_1stFloor",
+     "note": "nonliteral setvar value DEPT_STORE_FLOORNUM_1F"
+    },
+    {
+     "script": "LilycoveCity_DepartmentStoreElevator_EventScript_2ndFloor",
+     "note": "nonliteral setvar value DEPT_STORE_FLOORNUM_2F"
+    },
+    {
+     "script": "LilycoveCity_DepartmentStoreElevator_EventScript_3rdFloor",
+     "note": "nonliteral setvar value DEPT_STORE_FLOORNUM_3F"
+    },
+    {
+     "script": "LilycoveCity_DepartmentStoreElevator_EventScript_4thFloor",
+     "note": "nonliteral setvar value DEPT_STORE_FLOORNUM_4F"
+    },
+    {
+     "script": "LilycoveCity_DepartmentStoreElevator_EventScript_5thFloor",
+     "note": "nonliteral setvar value DEPT_STORE_FLOORNUM_5F"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet deptStoreFloor"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_POKELOT_PRIZE_PLACE": {
+   "index": 16461,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [
+    {
+     "script": "LilycoveCity_DepartmentStore_1F_EventScript_RecordPrizeNoRoom",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_POKELOT_PRIZE_ITEM": {
+   "index": 16453,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "LilycoveCity_DepartmentStore_1F_EventScript_RecordPrizeNoRoom",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "LilycoveCity_DepartmentStore_1F_EventScript_GivePrizeFromEarlier",
+     "note": "nonliteral setvar value ITEM_NONE"
+    },
+    {
+     "script": "C:lottery_corner.c",
+     "note": "dynamic VarSet ITEM_NONE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SS_TIDAL_STATE": {
+   "index": 16564,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "LilycoveCity_Harbor_EventScript_GoToSlateport",
+     "note": "nonliteral setvar value SS_TIDAL_BOARD_LILYCOVE"
+    },
+    {
+     "script": "LilycoveCity_Harbor_EventScript_GoToSlateportUnused",
+     "note": "nonliteral setvar value SS_TIDAL_BOARD_LILYCOVE"
+    },
+    {
+     "script": "SlateportCity_Harbor_EventScript_Lilycove",
+     "note": "nonliteral setvar value SS_TIDAL_BOARD_SLATEPORT"
+    },
+    {
+     "script": "SSTidalCorridor_EventScript_DepartSlateportForLilycove",
+     "note": "nonliteral setvar value SS_TIDAL_DEPART_SLATEPORT"
+    },
+    {
+     "script": "SSTidalCorridor_EventScript_DepartLilycoveForSlateport",
+     "note": "nonliteral setvar value SS_TIDAL_DEPART_LILYCOVE"
+    },
+    {
+     "script": "SSTidalRooms_EventScript_HalfwayToSlateport",
+     "note": "nonliteral setvar value SS_TIDAL_HALFWAY_SLATEPORT"
+    },
+    {
+     "script": "SSTidalRooms_EventScript_ArrivedInLilycove",
+     "note": "nonliteral setvar value SS_TIDAL_LAND_LILYCOVE"
+    },
+    {
+     "script": "SSTidalCorridor_EventScript_HalfwayToLilycove",
+     "note": "nonliteral setvar value SS_TIDAL_HALFWAY_LILYCOVE"
+    },
+    {
+     "script": "SSTidalCorridor_EventScript_ArrivedInSlateport",
+     "note": "nonliteral setvar value SS_TIDAL_LAND_SLATEPORT"
+    },
+    {
+     "script": "SSTidalRooms_EventScript_ArrivedInSlateport",
+     "note": "nonliteral setvar value SS_TIDAL_LAND_SLATEPORT"
+    }
+   ],
+   "set_only": false,
+   "trigger_values": []
+  },
+  "VAR_LILYCOVE_FAN_CLUB_STATE": {
+   "index": 16533,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_DEX_UPGRADE_JOHTO_STARTER_STATE": {
+   "index": 16595,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n_const_values": 6,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "VAR_OLDALE_RIVAL_STATE": {
+   "index": 16583,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_LITTLEROOT_TOWN_STATE": {
+   "index": 16464,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1,
+    3
+   ]
+  },
+  "VAR_LITTLEROOT_RIVAL_STATE": {
+   "index": 16525,
+   "const_values": [
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    2
+   ]
+  },
+  "VAR_SECRET_BASE_INITIALIZED": {
+   "index": 16521,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_BIRCH_LAB_STATE": {
+   "index": 16516,
+   "const_values": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    2,
+    4
+   ]
+  },
+  "VAR_SCOTT_BF_CALL_STEP_COUNTER": {
+   "index": 16629,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_REGISTER_BIRCH_STATE": {
+   "index": 16602,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_OLDALE_TOWN_STATE": {
+   "index": 16465,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_CABLE_CLUB_TUTORIAL_STATE": {
+   "index": 16589,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_JAGGED_PASS_ASH_WEATHER": {
+   "index": 16573,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_SLATEPORT_CITY_STATE": {
+   "index": 16472,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_SLATEPORT_HARBOR_STATE": {
+   "index": 16544,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_SHOULD_END_ABNORMAL_WEATHER": {
+   "index": 16441,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MAUVILLE_GYM_STATE": {
+   "index": 16531,
+   "const_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 5,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_WALLY_CALL_STEP_COUNTER": {
+   "index": 16626,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_SLATEPORT_OUTSIDE_MUSEUM_STATE": {
+   "index": 16594,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_METEOR_FALLS_STATE": {
+   "index": 16575,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MIRAGE_TOWER_STATE": {
+   "index": 16587,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MOSSDEEP_CITY_STATE": {
+   "index": 16477,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MOSSDEEP_SPACE_CENTER_STATE": {
+   "index": 16543,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MOSSDEEP_SPACE_CENTER_STAIR_GUARD_STATE": {
+   "index": 16542,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_STEVENS_HOUSE_STATE": {
+   "index": 16582,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_CABLE_CAR_STATION_STATE": {
+   "index": 16547,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_MT_PYRE_STATE": {
+   "index": 16569,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    2
+   ]
+  },
+  "VAR_NEW_MAUVILLE_STATE": {
+   "index": 16570,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1
+   ]
+  },
+  "VAR_PETALBURG_CITY_STATE": {
+   "index": 16471,
+   "const_values": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    2,
+    4
+   ]
+  },
+  "VAR_SCOTT_PETALBURG_ENCOUNTER": {
+   "index": 16585,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_ENIGMA_BERRY_AVAILABLE": {
+   "index": 16429,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_PETALBURG_WOODS_STATE": {
+   "index": 16536,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_ROUTE101_STATE": {
+   "index": 16480,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1,
+    2
+   ]
+  },
+  "VAR_RUSTBORO_CITY_STATE": {
+   "index": 16474,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "n_const_values": 8,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ]
+  },
+  "VAR_ROUTE104_STATE": {
+   "index": 16483,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_CYCLING_CHALLENGE_STATE": {
+   "index": 16553,
+   "const_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_ROUTE110_STATE": {
+   "index": 16489,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_TRICK_HOUSE_ENTER_FROM_CORRIDOR": {
+   "index": 16565,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PRIZE_PICKUP": {
+   "index": 16577,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_LEVEL": {
+   "index": 16452,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "Route110_TrickHouseEnd_EventScript_TrickMasterExit",
+     "op": "add",
+     "value": "1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRICK_HOUSE_BEING_WATCHED_STATE": {
+   "index": 16549,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_TRICK_HOUSE_ENTRANCE_STATE": {
+   "index": 16551,
+   "const_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n_const_values": 7,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "VAR_TRICK_HOUSE_FOUND_TRICK_MASTER": {
+   "index": 16550,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_1_STATE": {
+   "index": 16555,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_2_STATE": {
+   "index": 16556,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_3_STATE": {
+   "index": 16557,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_4_STATE": {
+   "index": 16558,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_5_STATE": {
+   "index": 16559,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_6_STATE": {
+   "index": 16560,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_7_STATE": {
+   "index": 16561,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_8_STATE": {
+   "index": 16562,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_TRICK_HOUSE_PUZZLE_7_STATE_2": {
+   "index": 16566,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_TRAINER_HILL_IS_ACTIVE": {
+   "index": 16598,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_GLASS_WORKSHOP_STATE": {
+   "index": 16574,
+   "const_values": [
+    1,
+    2,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "n_const_values": 9,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_ASH_GATHER_COUNT": {
+   "index": 16456,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "Route113_GlassWorkshop_EventScript_BlueFlute",
+     "op": "sub",
+     "value": "BLUE_FLUTE_PRICE"
+    },
+    {
+     "script": "Route113_GlassWorkshop_EventScript_YellowFlute",
+     "op": "sub",
+     "value": "YELLOW_FLUTE_PRICE"
+    },
+    {
+     "script": "Route113_GlassWorkshop_EventScript_RedFlute",
+     "op": "sub",
+     "value": "RED_FLUTE_PRICE"
+    },
+    {
+     "script": "Route113_GlassWorkshop_EventScript_WhiteFlute",
+     "op": "sub",
+     "value": "WHITE_FLUTE_PRICE"
+    },
+    {
+     "script": "Route113_GlassWorkshop_EventScript_BlackFlute",
+     "op": "sub",
+     "value": "BLACK_FLUTE_PRICE"
+    },
+    {
+     "script": "Route113_GlassWorkshop_EventScript_PrettyChair",
+     "op": "sub",
+     "value": "PRETTY_CHAIR_PRICE"
+    },
+    {
+     "script": "Route113_GlassWorkshop_EventScript_PrettyDesk",
+     "op": "sub",
+     "value": "PRETTY_DESK_PRICE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_FOSSIL_MANIAC_STATE": {
+   "index": 16588,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_ROUTE116_STATE": {
+   "index": 16495,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_ROUTE118_STATE": {
+   "index": 16497,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_WEATHER_INSTITUTE_STATE": {
+   "index": 16563,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_ROUTE119_STATE": {
+   "index": 16498,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_ROUTE121_STATE": {
+   "index": 16500,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_SAFARI_ZONE_STATE": {
+   "index": 16548,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_ROUTE128_STATE": {
+   "index": 16507,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_RUSTURF_TUNNEL_STATE": {
+   "index": 16538,
+   "const_values": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n_const_values": 5,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    2,
+    4,
+    5
+   ]
+  },
+  "VAR_FOSSIL_RESURRECTION_STATE": {
+   "index": 16580,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_WHICH_FOSSIL_REVIVED": {
+   "index": 16581,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_DEVON_CORP_3F_STATE": {
+   "index": 16527,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_BRINEY_HOUSE_STATE": {
+   "index": 16528,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT": {
+   "index": 16601,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_SEAFLOOR_CAVERN_STATE": {
+   "index": 16546,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_ICE_STEP_COUNT": {
+   "index": 16418,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [
+    {
+     "script": "SkyPillar_2F_OnTransition",
+     "source": null
+    },
+    {
+     "script": "SkyPillar_4F_OnTransition",
+     "source": null
+    },
+    {
+     "script": "CaveHole_FixCrackedGround",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "SootopolisCity_Gym_1F_EventScript_UnlockFirstStairs",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "SootopolisCity_Gym_1F_EventScript_UnlockSecondStairs",
+     "op": "add",
+     "value": "1"
+    },
+    {
+     "script": "SootopolisCity_Gym_1F_EventScript_UnlockThirdStairs",
+     "op": "add",
+     "value": "1"
+    }
+   ],
+   "set_only": false,
+   "trigger_values": [
+    0,
+    8,
+    28,
+    67
+   ]
+  },
+  "VAR_SKY_PILLAR_STATE": {
+   "index": 16586,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1
+   ]
+  },
+  "VAR_SKY_PILLAR_RAYQUAZA_CRY_DONE": {
+   "index": 16599,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_SLATEPORT_MUSEUM_1F_STATE": {
+   "index": 16554,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_SLATEPORT_FAN_CLUB_STATE": {
+   "index": 16567,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_SOOTOPOLIS_WALLACE_STATE": {
+   "index": 16600,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_SOOTOPOLIS_MYSTERY_EVENTS_STATE": {
+   "index": 16576,
+   "const_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    3
+   ]
+  },
+  "VAR_SS_TIDAL_SCOTT_STATE": {
+   "index": 16596,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_VICTORY_ROAD_1F_STATE": {
+   "index": 16579,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "VictoryRoad_1F_EventScript_WallyEntranceBattle",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_ABNORMAL_WEATHER_LOCATION": {
+   "index": 16439,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "AbnormalWeather_EventScript_EndEventAndCleanup_2",
+     "note": "nonliteral setvar value ABNORMAL_WEATHER_NONE"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet (randomValue % TERRA_CAVE_LOCATIONS"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet (randomValue % MARINE_CAVE_LOCATIONS"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet (randomValue % TERRA_CAVE_LOCATIONS"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet (randomValue % MARINE_CAVE_LOCATIONS"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet ABNORMAL_WEATHER_NONE"
+    },
+    {
+     "script": "C:overworld.c",
+     "note": "dynamic VarSet ABNORMAL_WEATHER_NONE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DISTRIBUTE_EON_TICKET": {
+   "index": 16447,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_CABLE_CLUB_STATE": {
+   "index": 16519,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [
+    {
+     "script": "CableClub_EventScript_EnterColosseum",
+     "source": null
+    },
+    {
+     "script": "CableClub_EventScript_EnterTradeCenter",
+     "source": null
+    },
+    {
+     "script": "CableClub_EventScript_EnterRecordCorner",
+     "source": null
+    },
+    {
+     "script": "CableClub_EventScript_EnterUnionRoom",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "C:union_room.c",
+     "note": "dynamic VarSet linkService"
+    },
+    {
+     "script": "C:union_room.c",
+     "note": "dynamic VarSet linkService"
+    }
+   ],
+   "set_only": false,
+   "trigger_values": []
+  },
+  "VAR_CONTEST_PRIZE_PICKUP": {
+   "index": 16522,
+   "const_values": [
+    0,
+    4
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_ALTERING_CAVE_WILD_SET": {
+   "index": 16446,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "MysteryGiftScript_AlteringCave",
+     "op": "add",
+     "value": "1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_ROAMER_POKEMON": {
+   "index": 16597,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_INIT_SECRET_BASE": {
+   "index": 16535,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_OBJ_GFX_ID_E": {
+   "index": 16414,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet trainerObjectGfxId"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet trainerObjectGfxId"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_BOY_1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAYS": {
+   "index": 16448,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:clock.c",
+     "note": "dynamic VarSet gLocalTime.days"
+    },
+    {
+     "script": "C:reset_rtc_screen.c",
+     "note": "dynamic VarSet gLocalTime.days"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_GIFT_PICHU_SLOT": {
+   "index": 16605,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_1": {
+   "index": 16606,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_2": {
+   "index": 16607,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_3": {
+   "index": 16608,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_4": {
+   "index": 16609,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_5": {
+   "index": 16610,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_6": {
+   "index": 16611,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_GIFT_UNUSED_7": {
+   "index": 16612,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_RESET_RTC_ENABLE": {
+   "index": 16428,
+   "const_values": [
+    0,
+    2336
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_FRIENDSHIP_STEP_COUNTER": {
+   "index": 16426,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_POISON_STEP_COUNTER": {
+   "index": 16427,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_CYCLING_ROAD_RECORD_TIME_L": {
+   "index": 16424,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet numFrames"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_CYCLING_ROAD_RECORD_TIME_H": {
+   "index": 16425,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet numFrames >> 16"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_CYCLING_ROAD_RECORD_COLLISIONS": {
+   "index": 16423,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet numBikeCollisions"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_PACIFIDLOG_TM_RECEIVED_DAY": {
+   "index": 16578,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet gLocalTime.days"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_FRONTIER_GAMBLER_SET_CHALLENGE": {
+   "index": 16433,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet challenge"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_PC_BOX_TO_SEND_MON": {
+   "index": 16438,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet box"
+    },
+    {
+     "script": "C:pokemon.c",
+     "note": "dynamic VarSet boxNo"
+    },
+    {
+     "script": "C:pokemon_storage_system.c",
+     "note": "dynamic VarSet StorageGetCurrentBox("
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_ABNORMAL_WEATHER_STEP_COUNTER": {
+   "index": 16440,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet steps"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SECRET_BASE_LOW_TV_FLAGS": {
+   "index": 16622,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:fldeff_misc.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:fldeff_misc.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:fldeff_misc.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:fldeff_misc.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:fldeff_misc.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:item.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_LOW_TV_FLAGS"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SECRET_BASE_LAST_ITEM_USED": {
+   "index": 16621,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:item.c",
+     "note": "dynamic VarSet itemId"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_REPEL_STEP_COUNT": {
+   "index": 16417,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:item_use.c",
+     "note": "dynamic VarSet GetItemHoldEffectParam(gSpecialVar_ItemId"
+    },
+    {
+     "script": "C:wild_encounter.c",
+     "note": "dynamic VarSet steps"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_POKELOT_RND1": {
+   "index": 16459,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:lottery_corner.c",
+     "note": "dynamic VarSet highNum"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_POKELOT_RND2": {
+   "index": 16460,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:lottery_corner.c",
+     "note": "dynamic VarSet lowNum"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SEEDOT_SIZE_RECORD": {
+   "index": 16455,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:pokemon_size_record.c",
+     "note": "dynamic VarSet DEFAULT_MAX_SIZE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_LOTAD_SIZE_RECORD": {
+   "index": 16463,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:pokemon_size_record.c",
+     "note": "dynamic VarSet DEFAULT_MAX_SIZE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_CURRENT_SECRET_BASE": {
+   "index": 16468,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet i"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SECRET_BASE_MAP": {
+   "index": 16422,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet gMapHeader.regionMapSectionId"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SECRET_BASE_STEP_COUNTER": {
+   "index": 16620,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_STEP_COUNTER"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SECRET_BASE_HIGH_TV_FLAGS": {
+   "index": 16623,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet VarGet(VAR_SECRET_BASE_HIGH_TV_FLAGS"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_SECRET_BASE_IS_NOT_LOCAL": {
+   "index": 16624,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet TRUE"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet FALSE"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet FALSE"
+    },
+    {
+     "script": "C:secret_base.c",
+     "note": "dynamic VarSet FALSE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MIRAGE_RND_H": {
+   "index": 16420,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:time_events.c",
+     "note": "dynamic VarSet rnd >> 16"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MIRAGE_RND_L": {
+   "index": 16421,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:time_events.c",
+     "note": "dynamic VarSet rnd"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_SLOTS": {
+   "index": 16614,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_SLOTS"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_ROULETTE": {
+   "index": 16619,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_ROULETTE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_WILDS": {
+   "index": 16615,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_WILDS"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_BLENDER": {
+   "index": 16616,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_BLENDER"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_PLANTED_BERRIES": {
+   "index": 16617,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_PLANTED_BERRIES"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_PICKED_BERRIES": {
+   "index": 16618,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_PICKED_BERRIES"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DAILY_BP": {
+   "index": 16625,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:tv.c",
+     "note": "dynamic VarSet VarGet(VAR_DAILY_BP"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_WONDER_NEWS_STEP_COUNTER": {
+   "index": 16430,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  }
+ },
+ "documented": {
+  "VAR_LITTLEROOT_INTRO_STATE": {
+   "1": "In truck male",
+   "2": "In truck female",
+   "3": "Entered house",
+   "4": "Told to go set clock",
+   "5": "Entered 2F to set clock",
+   "6": "Set clock",
+   "7": "Told to go meet rival"
+  },
+  "VAR_LITTLEROOT_HOUSES_STATE_BRENDAN": {
+   "1": "On Truck (and is corresponding gender)",
+   "2": "Met Rival's Mom (and is corresponding gender)",
+   "3": "Entered Hall of Fame",
+   "4": "Completed Lati TV / SS Ticket event",
+   "5": "Exited house after above event"
+  },
+  "VAR_LITTLEROOT_HOUSES_STATE_MAY": {
+   "1": "On Truck (and is corresponding gender)",
+   "2": "Met Rival's Mom (and is corresponding gender)",
+   "3": "Entered Hall of Fame",
+   "4": "Completed Lati TV / SS Ticket event",
+   "5": "Exited house after above event"
+  },
+  "VAR_DEX_UPGRADE_JOHTO_STARTER_STATE": {
+   "1": "Beat Elite Four, Dex upgrade ready",
+   "2": "Received National Dex",
+   "3": "Left lab after receiving National Dex",
+   "4": "Entered lab after catching all Hoenn mons",
+   "5": "Birch told player to choose Johto starter",
+   "6": "Chose Johto starter"
+  },
+  "VAR_LITTLEROOT_TOWN_STATE": {
+   "1": "Met Rival",
+   "2": "Saving Birch",
+   "3": "Received Pokedex",
+   "4": "Received Running Shoes"
+  },
+  "VAR_LITTLEROOT_RIVAL_STATE": {
+   "1": "Never occurs",
+   "2": "Entered Rival's bedroom",
+   "3": "Met Rival",
+   "4": "Received Pokedex"
+  },
+  "VAR_BIRCH_LAB_STATE": {
+   "1": "Never occurs",
+   "2": "Chose starter",
+   "3": "Received starter in lab",
+   "4": "Defeated rival on Route 103",
+   "5": "Received pokedex"
+  },
+  "VAR_TRICK_HOUSE_ENTRANCE_STATE": {
+   "0": "Trick Master is hiding",
+   "1": "Trick Master has left at start of challenge",
+   "2": "Trick Master ready to give normal reward from previous challenge (if bag was full)",
+   "3": "Trick Master still making next puzzle",
+   "4": "Finished final puzzle",
+   "5": "Completed previous challenge",
+   "6": "'Trick Master' mechadoll ready to give Tent reward from final challenge (if bag was full)"
+  }
+ }
+}
