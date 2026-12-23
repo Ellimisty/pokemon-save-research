@@ -1,0 +1,115 @@
+{
+  "template": "emerald.sav",
+  "trainer": {
+    "name": "BUILDER",
+    "money": 999999,
+    "coins": 5000,
+    "id": 12345,
+    "secret_id": 9999
+  },
+  "party": [
+    {
+      "species": "rayquaza",
+      "level": 70,
+      "moves": [
+        "DRAGON_CLAW",
+        "FLY",
+        "EXTREME_SPEED",
+        "EARTHQUAKE"
+      ],
+      "ivs": {
+        "hp": 31,
+        "attack": 31,
+        "defense": 31,
+        "speed": 31,
+        "sp_attack": 31,
+        "sp_defense": 31
+      },
+      "evs": {
+        "attack": 252,
+        "speed": 252,
+        "hp": 4
+      },
+      "nature": "adamant",
+      "held_item": "LEFTOVERS",
+      "nickname": "SKYFISH"
+    },
+    {
+      "species": "torchic",
+      "level": 5,
+      "moves": [
+        "SCRATCH",
+        "GROWL"
+      ]
+    },
+    {
+      "species": "deoxys",
+      "level": 30,
+      "moves": [
+        "PSYCHO_BOOST"
+      ],
+      "met_level": 30
+    }
+  ],
+  "boxes": {
+    "1": [
+      {
+        "species": "mew",
+        "level": 30,
+        "moves": [
+          "POUND"
+        ]
+      },
+      {
+        "species": "bulbasaur",
+        "level": 5
+      }
+    ]
+  },
+  "bag": {
+    "items": [
+      [
+        "POTION",
+        5
+      ],
+      [
+        "MASTER_BALL",
+        1
+      ]
+    ],
+    "key_items": [
+      [
+        "MACH_BIKE",
+        1
+      ]
+    ],
+    "tmhm": [
+      [
+        "TM26",
+        1
+      ],
+      [
+        "HM03",
+        1
+      ]
+    ],
+    "berries": [
+      [
+        "ORAN_BERRY",
+        3
+      ]
+    ],
+    "pc": [
+      [
+        "RARE_CANDY",
+        99
+      ]
+    ]
+  },
+  "pokedex": {
+    "seen": [
+      252,
+      253
+    ]
+  }
+}

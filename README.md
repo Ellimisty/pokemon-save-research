@@ -43,19 +43,33 @@ computation), items, money, position, and arbitrary progression bits.
 
 ## Gen 3 (Game Boy Advance)
 
-`gen3/` contains the first Gen 3 milestone: a validated parser for
+`gen3/` contains a validated parser **and save builder** for
 Ruby/Sapphire/Emerald/FireRed/LeafGreen 128 KiB saves — sector/slot layer,
-version detection, money decryption, and full Pokémon decryption
-(substruct permutation + XOR + checksum), verified against real saves with
-**1,297/1,297 boxed Pokémon decoding validly** across all five international
-versions.  See `gen3/GEN3_SAVE_FORMAT_NOTES.md` for the format write-up —
+version detection, money/item-quantity decryption, and full Pokémon
+encryption+decryption (substruct permutation + XOR + checksum), verified
+against real saves with **1,297/1,297 boxed Pokémon decoding validly**
+across all five international versions, and the stat formula validated
+against real save data (137/138 exact, the one miss being a hacked mon's
+stale stats).  See `gen3/GEN3_SAVE_FORMAT_NOTES.md` for the format write-up —
 including the substruct-permutation trap (the decompilation's table is
 type-to-position, not position-to-type) that silently corrupts 58% of
 Pokémon if read backwards while checksums still pass.
 
 ```sh
-python gen3/analyze_gen3.py
+python gen3/analyze_gen3.py saves/emerald.sav
+python gen3/gen3_save_builder.py gen3/test_spec_em.json out.sav
 ```
+
+The builder (`gen3_save_builder.py`) manufactures saves from a JSON spec
+using template mutation, like the Gen 1 tool: trainer, party/boxed Pokémon
+(nature-aware personality generation, exact Gen 3 stats, encryption),
+bag/PC items (quantities XOR-encrypted where the game requires it),
+Pokédex (national numbering), position, and arbitrary event flags/vars.
+The write path zeroes sector padding so the full-data-area checksum equals
+the game's chunk-size checksum regardless of version-specific struct sizes,
+re-signs every sector, and bumps the slot counter so the game prefers the
+manufactured slot.  Output is verified by re-parsing with the independent
+read path.
 
 ## The progression-counting research
 

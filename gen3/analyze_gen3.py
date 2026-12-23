@@ -283,12 +283,14 @@ def detect_version(chunk_sizes: dict[int, list[int]], blocks: dict) -> str:
     return "unknown"
 
 
-def parse_items(data: bytes, offset: int, count: int) -> list[dict]:
+def parse_items(data: bytes, offset: int, count: int, qty_key: int = 0) -> list[dict]:
+    # bag quantities are XOR-encrypted with the save encryption key (low 16 bits)
+    # in Emerald/FRLG; PC quantities and all of RS are stored raw
     out = []
     for i in range(count):
         item, qty = le16(data, offset + i * 4), le16(data, offset + i * 4 + 2)
         if item:
-            out.append({"item": item, "quantity": qty})
+            out.append({"item": item, "quantity": qty ^ qty_key})
     return out
 
 
@@ -314,6 +316,7 @@ def parse_save(data: bytes) -> dict:
         enc_key = le32(sb2, 0xF20)
     else:
         enc_key = le32(sb2, 0xAC)
+    qty_key = enc_key & 0xFFFF
     money = le32(sb1, L["money"]) ^ enc_key
     coins = le16(sb1, L["coins"]) ^ (enc_key & 0xFFFF if version != "ruby/sapphire" else 0)
     if version == "ruby/sapphire":
@@ -366,11 +369,11 @@ def parse_save(data: bytes) -> dict:
         "boxes": boxes,
         "inventory": {
             "pc": parse_items(sb1, L["pc_items"], 50),
-            "items": parse_items(sb1, L["bag_items"], 20),
-            "key_items": parse_items(sb1, L["bag_keyitems"], 20),
-            "pokeballs": parse_items(sb1, L["bag_pokeballs"], 16),
-            "tmhm": parse_items(sb1, L["bag_tmhm"], 64),
-            "berries": parse_items(sb1, L["bag_berries"], 46),
+            "items": parse_items(sb1, L["bag_items"], 20, qty_key),
+            "key_items": parse_items(sb1, L["bag_keyitems"], 20, qty_key),
+            "pokeballs": parse_items(sb1, L["bag_pokeballs"], 16, qty_key),
+            "tmhm": parse_items(sb1, L["bag_tmhm"], 64, qty_key),
+            "berries": parse_items(sb1, L["bag_berries"], 46, qty_key),
         },
         "progression": {
             "flags_offset": L["flags"],
