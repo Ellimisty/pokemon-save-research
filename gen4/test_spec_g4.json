@@ -1,0 +1,12 @@
+{
+  "trainer": {"name": "DEVIN", "id": 42424, "money": 999999, "badges": 255,
+              "playtime_hours": 100, "playtime_minutes": 30},
+  "party": [
+    {"species": "INFERNAPE", "level": 50, "nature": 10, "ivs": 31,
+     "evs": {"hp": 0, "attack": 252, "defense": 0, "speed": 252, "sp_attack": 0, "sp_defense": 4},
+     "moves": ["FLAMETHROWER", "CLOSECOMBAT", "UTURN", "MACHPUNCH"],
+     "nickname": "INFERNO"},
+    {"species": "GIRATINA", "level": 70, "moves": ["SHADOWFORCE", "DRAGONCLAW", "EARTHPOWER", "AURASPHERE"]}
+  ],
+  "boxes": {"1": [{"species": "MEW", "level": 5, "moves": ["POUND"]}]}
+}
