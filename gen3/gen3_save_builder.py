@@ -537,13 +537,32 @@ def build_save(spec: dict) -> tuple[bytes, dict]:
         chunks[i] = chunk(bytes(storage), i - 5)
 
     counter = slot_info["counter"] + 1
-    for s in slot_info["sectors"]:
+    # Write BOTH slots: the game picks the valid highest-counter slot, and
+    # writing only one leaves a fallback path where a marginal checksum or
+    # rotation mismatch silently loads the stale unpatched slot (observed:
+    # probe booted the template position instead of the patched one).
+    # Both slots carry identical patched data, so either selection is correct.
+    all_sectors = parse_sectors(bytes(data))
+    for s in all_sectors:
+        if s["index"] >= 28:
+            continue  # hall-of-fame/trainer-tower sectors are not save slots
         sid = s["id"]
-        if sid not in chunks:
+        if sid not in chunks or sid >= 14:
             continue
         base = s["index"] * SECTOR_SIZE
+        slot_offset = 0 if s["index"] < 14 else 1
         content = chunks[sid]
-        words_sum = sum(le32(content, w) for w in range(0, SECTOR_DATA_SIZE, 4))
+        # The game checksums only locations[id].size bytes — the chunk size,
+        # not the full data area. Partial chunks (SaveBlock2, the tail chunks
+        # of SaveBlock1 and PokemonStorage) therefore need per-id sizes;
+        # checksumming the full area invalidates the whole slot, which is
+        # what made manufactured saves silently fall back to the unpatched
+        # backup slot. Sizes derived empirically from valid game-written saves.
+        CHUNK_SIZES = {0: 3876, 1: 3960, 2: 3968, 3: 3952, 4: 3812, 5: 3968,
+                       6: 3968, 7: 3968, 8: 3968, 9: 1412, 10: 3444, 11: 3968,
+                       12: 3968, 13: 2000}
+        chk_size = CHUNK_SIZES.get(sid, SECTOR_DATA_SIZE)
+        words_sum = sum(le32(content, w) for w in range(0, chk_size - chk_size % 4, 4))
         folded = ((words_sum >> 16) + (words_sum & 0xFFFF)) & 0xFFFF
         data[base:base + SECTOR_DATA_SIZE] = content
         # zero the unused footer pad
@@ -552,7 +571,9 @@ def build_save(spec: dict) -> tuple[bytes, dict]:
         data[footer:footer + 2] = sid.to_bytes(2, "little")
         data[footer + 2:footer + 4] = folded.to_bytes(2, "little")
         data[footer + 4:footer + 8] = SIGNATURE.to_bytes(4, "little")
-        data[footer + 8:footer + 12] = counter.to_bytes(4, "little")
+        # primary slot wins the race; backup is one behind
+        slot_counter = counter if slot_offset == slot_info["current"] else counter - 1
+        data[footer + 8:footer + 12] = slot_counter.to_bytes(4, "little")
 
     info = {"version": version, "counter": counter, "slot": slot_info["current"]}
     return bytes(data), info
