@@ -1,0 +1,16 @@
+{
+  "version": "crystal",
+  "trainer": {"name": "DEVIN", "id": 42424, "money": 999999,
+              "badges_johto": 255, "badges_kanto": 255, "gender": 0,
+              "playtime_hours": 50, "playtime_minutes": 30},
+  "party": [
+    {"species": "TYPHLOSION", "level": 50, "dvs": 15,
+     "stat_exp": {"hp": 65535, "attack": 65535, "defense": 65535, "speed": 65535, "special": 65535},
+     "moves": ["FLAMETHROWER", "EARTHQUAKE", "THUNDERPUNCH", "QUICK_ATTACK"],
+     "nickname": "INFERNO"},
+    {"species": "LUGIA", "level": 70, "moves": ["AEROBLAST", "HYDRO_PUMP", "PSYCHIC", "RECOVER"]}
+  ],
+  "boxes": {"1": [{"species": "MEW", "level": 5, "moves": ["POUND"]}]},
+  "dex_caught": [157, 249, 151],
+  "dex_seen": [157, 249, 151, 250]
+}
