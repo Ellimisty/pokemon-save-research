@@ -281,3 +281,59 @@ are genuinely persistent.  Classification rule to implement: a flag/var is
 derived if every write to it is dominated by OnTransition execution — which
 requires the call-graph reachability analysis of which scripts run at load
 vs. at player initiative.
+
+
+---
+
+# Phase 3 status report — derivation analysis, with a surprise
+
+`gen3_derivation.py` builds the script call graph (12k+ labels), computes the
+load-time closure (355 load-type root scripts → 965 scripts reachable at map
+load), and classifies every flag/var by where its writes occur.
+
+## The surprise: derivation is a *small* correction in Gen 3
+
+The Phase 3 hypothesis was that most `FLAG_HIDE_*` visibility flags would be
+rewritten at load time as functions of var state (derived, not independent).
+**Measured reality: only 27 flags are recompute-derived.**  The reason is
+architectural: the Gen 3 engine reads each object's visibility flag
+*directly* when loading the map (the flag is a field in the object's
+`map.json` entry) — no script recompute is needed.  Hide flags are set once
+in gameplay event scripts when the story advances and then simply persist.
+The 27 genuinely recompute-derived flags are rotating/conditional NPCs
+(Battle Frontier apprentice, reporters, Blend Master) — exactly the cases
+with dedicated Show/Hide load scripts.  51 more hide flags are
+load-monotonic (one-directional writes at load — persistent accumulations).
+
+Flag classification totals: 507 gameplay-persistent, 134 load-monotonic,
+27 recompute-derived (excluded from independent counting).
+
+## Vars: zero transience at value granularity
+
+Unlike Gen 1's per-map script bytes (which advanced many times per scene),
+Gen 3's frame-table design advances each state var **exactly once per
+scene** — the var value is what triggers the next scene.  Every one of the
+172 extracted state-machine values has resting evidence (some script sets it
+and does not overwrite it before ending).  Cross-script multi-advance
+sequences remain a theoretical exception but the structure strongly argues
+against them; documented as a bounding assumption.
+
+The practical consequence: **no quiescence correction applies to the var
+side** — the binding constraints on the count are ordering, mutual
+exclusion, and coupling, exactly the Gen 1 structural ceiling.
+
+## First count estimate (Emerald, coarse upper bound)
+
+| population | size |
+|---|---|
+| trainer-defeated bits | 854 |
+| hidden-item bits | ~70–113 |
+| gameplay-persistent story/hide flags | 176 |
+| persistent vars (92 counted) | product ≈ 10^40.6 value-combinations |
+
+**Coarse upper bound ≈ 10^372** (vs. Gen 1's coarse 10^220 — more content,
+bigger state).  Caveats: trainer bits treated as fully independent (true
+for most, per Gen 1's analysis); mutex pairs (gender-parallel var tracks,
+starter choice) and ordering constraints not yet applied — those are
+Phase 4 (BDD machinery transfers directly).  Coupling between hide flags
+and story vars has the same structural ceiling documented for Gen 1.
