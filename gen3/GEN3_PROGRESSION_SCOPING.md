@@ -337,3 +337,64 @@ for most, per Gen 1's analysis); mutex pairs (gender-parallel var tracks,
 starter choice) and ordering constraints not yet applied — those are
 Phase 4 (BDD machinery transfers directly).  Coupling between hide flags
 and story vars has the same structural ceiling documented for Gen 1.
+
+
+---
+
+# Phase 4 status report — constraints, and the structural picture
+
+## Mutex analysis: weak in Emerald (unlike Gen 1)
+
+The one significant mutex pair is the gender-parallel var tracks
+`VAR_LITTLEROOT_HOUSES_STATE_MAY`/`_BRENDAN` — only one track is live per
+playthrough, collapsing 36 joint states to 11 (**−0.5 orders**).  Gen 1's
+fossil/Hitmon mutexes have no Emerald analog: both fossils ARE obtainable
+in Emerald (unchosen one appears in the post-game Desert Underpass), both
+roamers are obtainable, and there is no Hitmon-style either/or reward.
+Starter choice is intrinsically mutex'd inside a single var's value, so it
+needs no separate constraint.
+
+## Composite bounds (Emerald)
+
+| bound | value |
+|---|---|
+| B0 coarse (no constraints) | 10^371.7 |
+| B1 + gender mutex | 10^371.2 |
+| **independence floor** (924 trainer+hidden bits alone) | **10^278.2** |
+
+## The structural picture — why further tightening hits the Gen 1 ceiling
+
+The 93-order gap between floor and upper bound is the joint story-flag/var
+space, which IS heavily ordered in reality.  But the ordering corrections
+are bounded by the same structural facts documented for Gen 1:
+
+1. **Saves at every point in time count.**  Any quest line you can abandon
+   partway contributes its full set of prefix states, and independent quest
+   lines combine freely — the product structure is correct for them.
+2. **Ordering collapses only genuine chains.**  Example: the eight Trick
+   House puzzle vars are a strict sequence — their joint contribution
+   collapses from product (~3^8) to a small chain count.  The story spine
+   (littleroot → rustboro → …) is partly chained this way.  Extracting the
+   exact chain structure needs map-access reachability (which areas gate
+   which scenes) — real work, worth perhaps 20–40 orders on the var side,
+   but the final count stays > 10^278 regardless because the floor bits are
+   provably near-independent.
+3. **Trainers/hidden items: subset independence verified by construction.**
+   Optional trainers can be fought or skipped in any combination endgame;
+   missable trainers (hideout grunts) can be fought or skipped in any
+   combination *before* the point of no return — either way the subset
+   lattice is complete.  Only forced-mandatory trainers (gym leaders,
+   story-blocking fights, a few dozen) are not free bits in post-story
+   states.  Hidden items are pure pickup choices, fully independent.
+
+## Bottom line for Emerald
+
+The true count of canonical progression states satisfies roughly
+
+**10^278 < count < 10^371**
+
+with the truth much closer to the floor than the ceiling — dominated by
+genuinely independent optional content, exactly the Gen 1 conclusion at a
+larger scale (Gen 1: ~10^178; Emerald's floor alone is 10^278).  The
+remaining research (chain extraction via map-access reachability) tightens
+the upper bound toward ~10^300 but cannot change the astronomical character.
