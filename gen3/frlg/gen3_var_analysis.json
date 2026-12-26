@@ -1,0 +1,1522 @@
+{
+ "vars": {
+  "VAR_OBJ_GFX_ID_0": {
+   "index": 16400,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "BirthIsland_Exterior_OnTransition",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_DEOXYS_N"
+    },
+    {
+     "script": "FuchsiaCity_EventScript_SetOmanyteGfx",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_OMANYTE"
+    },
+    {
+     "script": "FuchsiaCity_EventScript_SetKabutoGfx",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_KABUTO"
+    },
+    {
+     "script": "ViridianCity_EventScript_SetOldManNormal",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_OLD_MAN_1"
+    },
+    {
+     "script": "ViridianCity_EventScript_SetOldManStandingByRoad",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_OLD_MAN_1"
+    },
+    {
+     "script": "ViridianCity_EventScript_SetOldManBlockingRoad",
+     "note": "nonliteral setvar value OBJ_EVENT_GFX_OLD_MAN_LYING_DOWN"
+    },
+    {
+     "script": "C:battle_tower.c",
+     "note": "dynamic VarSet OBJ_EVENT_GFX_YOUNGSTER"
+    },
+    {
+     "script": "C:trainer_tower.c",
+     "note": "dynamic VarSet trainerGfx1"
+    },
+    {
+     "script": "C:trainer_tower.c",
+     "note": "dynamic VarSet trainerGfx1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DEOXYS_INTERACTION_STEP_COUNTER": {
+   "index": 16422,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet count"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_DEOXYS_INTERACTION_NUM": {
+   "index": 16446,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet r5"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_ELEVATOR_FLOOR": {
+   "index": 16442,
+   "const_values": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "n_const_values": 14,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet floor"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MAP_SCENE_ROUTE22": {
+   "index": 16468,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    3
+   ]
+  },
+  "VAR_MAP_SCENE_CERULEAN_CITY_RIVAL": {
+   "index": 16466,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_CERULEAN_CITY_ROCKET": {
+   "index": 16509,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_CINNABAR_ISLAND_2": {
+   "index": 16522,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_CINNABAR_ISLAND": {
+   "index": 16497,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    3
+   ]
+  },
+  "VAR_MAP_SCENE_ONE_ISLAND_HARBOR": {
+   "index": 16501,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_REVIVE_STATE": {
+   "index": 16490,
+   "const_values": [
+    0,
+    1,
+    2
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MAP_SCENE_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM_WHICH_FOSSIL": {
+   "index": 16489,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowHelixFossil",
+     "note": "nonliteral setvar value HELIX_FOSSIL"
+    },
+    {
+     "script": "CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowDomeFossil",
+     "note": "nonliteral setvar value DOME_FOSSIL"
+    },
+    {
+     "script": "CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_ShowOldAmber",
+     "note": "nonliteral setvar value OLD_AMBER"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MAP_SCENE_FIVE_ISLAND_LOST_CAVE_ROOM10": {
+   "index": 16515,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_FIVE_ISLAND_RESORT_GORGEOUS": {
+   "index": 16516,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_RESORT_GORGEOUS_REQUESTED_MON": {
+   "index": 16438,
+   "const_values": [
+    65535
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "FiveIsland_ResortGorgeous_House_EventScript_ShowRequestedMon",
+     "note": "nonliteral setvar value SPECIES_NONE"
+    },
+    {
+     "script": "FiveIsland_ResortGorgeous_House_EventScript_NoRoomForReward",
+     "note": "nonliteral setvar value SPECIES_NONE"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SampleResortGorgeousMon("
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MAP_SCENE_ROCKET_WAREHOUSE": {
+   "index": 16520,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_FOUR_ISLAND": {
+   "index": 16518,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_ICEFALL_CAVE_BACK": {
+   "index": 16512,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE": {
+   "index": 16494,
+   "const_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    3
+   ]
+  },
+  "VAR_MAP_SCENE_INDIGO_PLATEAU_EXTERIOR": {
+   "index": 16517,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_S_S_ANNE_2F_CORRIDOR": {
+   "index": 16475,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_MT_EMBER_EXTERIOR": {
+   "index": 16511,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_MT_MOON_B2F": {
+   "index": 16523,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F": {
+   "index": 16502,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "n_const_values": 7,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    2
+   ]
+  },
+  "VAR_MAP_SCENE_PALLET_TOWN_RIVALS_HOUSE": {
+   "index": 16472,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY": {
+   "index": 16496,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB": {
+   "index": 16469,
+   "const_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "n_const_values": 9,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    3,
+    7
+   ]
+  },
+  "VAR_MAP_SCENE_PALLET_TOWN_OAK": {
+   "index": 16464,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    2
+   ]
+  },
+  "VAR_MAP_SCENE_PALLET_TOWN_PLAYERS_HOUSE_2F": {
+   "index": 16470,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_POKEMON_CENTER_TEALA": {
+   "index": 16508,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_VIRIDIAN_CITY_MART": {
+   "index": 16471,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_VIRIDIAN_CITY_OLD_MAN": {
+   "index": 16465,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1
+   ]
+  },
+  "VAR_STARTER_MON": {
+   "index": 16433,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "PalletTown_ProfessorOaksLab_EventScript_ChoseStarter",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false
+  },
+  "VAR_MAP_SCENE_PEWTER_CITY_MUSEUM_1F": {
+   "index": 16481,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_PEWTER_CITY": {
+   "index": 16492,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_POKEMON_LEAGUE": {
+   "index": 16488,
+   "const_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 5,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "VAR_MAP_SCENE_POKEMON_TOWER_2F": {
+   "index": 16477,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_POKEMON_TOWER_6F": {
+   "index": 16473,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_VICTORY_ROAD_1F": {
+   "index": 16484,
+   "const_values": [
+    0,
+    100
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    99
+   ]
+  },
+  "VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER1": {
+   "index": 16485,
+   "const_values": [
+    0,
+    100
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    99
+   ]
+  },
+  "VAR_MAP_SCENE_VICTORY_ROAD_2F_BOULDER2": {
+   "index": 16486,
+   "const_values": [
+    0,
+    100
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    99
+   ]
+  },
+  "VAR_MAP_SCENE_VICTORY_ROAD_3F": {
+   "index": 16487,
+   "const_values": [
+    0,
+    100
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    99
+   ]
+  },
+  "VAR_MAP_SCENE_ROUTE24": {
+   "index": 16491,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_ROUTE5_ROUTE6_ROUTE7_ROUTE8_GATES": {
+   "index": 16482,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_SAFFRON_CITY_DOJO": {
+   "index": 16513,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_SAFFRON_CITY_POKEMON_TRAINER_FAN_CLUB": {
+   "index": 16499,
+   "const_values": [
+    1,
+    2
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_SEAFOAM_ISLANDS_B4F": {
+   "index": 16483,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1
+   ]
+  },
+  "VAR_MAP_SCENE_SEVEN_ISLAND_HOUSE_ROOM1": {
+   "index": 16500,
+   "const_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2,
+    3
+   ]
+  },
+  "VAR_MAP_SCENE_TRAINER_TOWER": {
+   "index": 16514,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_SILPH_CO_11F": {
+   "index": 16480,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_SILPH_CO_7F": {
+   "index": 16476,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_SIX_ISLAND_POKEMON_CENTER_1F": {
+   "index": 16521,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_VERMILION_CITY": {
+   "index": 16510,
+   "const_values": [
+    1,
+    2,
+    3
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    1,
+    2
+   ]
+  },
+  "VAR_VERMILION_CITY_TICKET_CHECK_TRIGGER": {
+   "index": 16467,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_THREE_ISLAND": {
+   "index": 16507,
+   "const_values": [
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 3,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    2,
+    3
+   ]
+  },
+  "VAR_MAP_SCENE_TWO_ISLAND_JOYFUL_GAME_CORNER": {
+   "index": 16505,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    2
+   ]
+  },
+  "VAR_MAP_SCENE_TWO_ISLAND": {
+   "index": 16504,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR": {
+   "index": 16474,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_CABLE_CLUB_STATE": {
+   "index": 16495,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [
+    {
+     "script": "CableClub_EventScript_EnterColosseum",
+     "source": null
+    },
+    {
+     "script": "CableClub_EventScript_EnterTradeCenter",
+     "source": null
+    },
+    {
+     "script": "CableClub_EventScript_EnterUnionRoom",
+     "source": null
+    }
+   ],
+   "arithmetic": [
+    {
+     "script": "C:union_room.c",
+     "note": "dynamic VarSet linkService"
+    },
+    {
+     "script": "C:union_room.c",
+     "note": "dynamic VarSet linkService"
+    }
+   ],
+   "set_only": false,
+   "trigger_values": []
+  },
+  "VAR_ICE_STEP_COUNT": {
+   "index": 16432,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [
+    {
+     "script": "EventScript_FixCrackedGround",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false,
+   "trigger_values": [
+    0
+   ]
+  },
+  "VAR_MAP_SCENE_ROUTE23": {
+   "index": 16479,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [
+    {
+     "script": "Route23_EventScript_RecognizeBoulderBadge",
+     "source": null
+    },
+    {
+     "script": "Route23_EventScript_RecognizeBadge",
+     "source": null
+    },
+    {
+     "script": "Route23_EventScript_RecognizeBoulderBadgeTrigger",
+     "source": null
+    },
+    {
+     "script": "Route23_EventScript_RecognizeBadgeTrigger",
+     "source": null
+    }
+   ],
+   "arithmetic": [],
+   "set_only": false,
+   "trigger_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "VAR_HOF_BRAG_STATE": {
+   "index": 16457,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_EGG_BRAG_STATE": {
+   "index": 16458,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_LINK_WIN_BRAG_STATE": {
+   "index": 16459,
+   "const_values": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "n_const_values": 4,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MASSAGE_COOLDOWN_STEP_COUNTER": {
+   "index": 16421,
+   "const_values": [
+    0,
+    500
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet count + 1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MAP_SCENE_ROUTE16": {
+   "index": 16478,
+   "const_values": [
+    0,
+    1
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true,
+   "trigger_values": [
+    0,
+    1
+   ]
+  },
+  "VAR_EVENT_PICHU_SLOT": {
+   "index": 16565,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_1": {
+   "index": 16566,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_2": {
+   "index": 16567,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_3": {
+   "index": 16568,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_4": {
+   "index": 16569,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_5": {
+   "index": 16570,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_6": {
+   "index": 16571,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_MYSTERY_GIFT_7": {
+   "index": 16572,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_ALTERING_CAVE_WILD_SET": {
+   "index": 16420,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_RESET_RTC_ENABLE": {
+   "index": 16434,
+   "const_values": [
+    0,
+    2336
+   ],
+   "n_const_values": 2,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_HAPPINESS_STEP_COUNTER": {
+   "index": 16417,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_POISON_STEP_COUNTER": {
+   "index": 16418,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_RESORT_GOREGEOUS_STEP_COUNTER": {
+   "index": 16437,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet var4035"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_RESORT_GORGEOUS_REWARD": {
+   "index": 16443,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SampleResortGorgeousReward("
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_1": {
+   "index": 16451,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SpeciesToMailSpecies(species[0], personality[0]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_2": {
+   "index": 16452,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SpeciesToMailSpecies(species[1], personality[1]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_3": {
+   "index": 16453,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SpeciesToMailSpecies(species[2], personality[2]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_4": {
+   "index": 16454,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SpeciesToMailSpecies(species[3], personality[3]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_5": {
+   "index": 16455,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SpeciesToMailSpecies(species[4], personality[4]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_6": {
+   "index": 16456,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet SpeciesToMailSpecies(species[5], personality[5]"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_TRAINER_CARD_MON_ICON_TINT_IDX": {
+   "index": 16450,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet gSpecialVar_0x8004"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_QL_ENTRANCE": {
+   "index": 16461,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet i"
+    },
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet QL_LOCATION_GAME_CORNER"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_PC_BOX_TO_SEND_MON": {
+   "index": 16439,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:field_specials.c",
+     "note": "dynamic VarSet i"
+    },
+    {
+     "script": "C:pokemon.c",
+     "note": "dynamic VarSet boxNo"
+    },
+    {
+     "script": "C:pokemon_storage_system_tasks.c",
+     "note": "dynamic VarSet StorageGetCurrentBox("
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_REPEL_STEP_COUNT": {
+   "index": 16416,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:item_use.c",
+     "note": "dynamic VarSet ItemId_GetHoldEffectParam(gSpecialVar_ItemId"
+    },
+    {
+     "script": "C:wild_encounter.c",
+     "note": "dynamic VarSet steps"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_ENIGMA_BERRY_AVAILABLE": {
+   "index": 16435,
+   "const_values": [
+    1
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_HERACROSS_SIZE_RECORD": {
+   "index": 16445,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:pokemon_size_record.c",
+     "note": "dynamic VarSet DEFAULT_MAX_SIZE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_MAGIKARP_SIZE_RECORD": {
+   "index": 16448,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:pokemon_size_record.c",
+     "note": "dynamic VarSet DEFAULT_MAX_SIZE"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_QLBAK_MAP_LAYOUT": {
+   "index": 16558,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:quest_log.c",
+     "note": "dynamic VarSet gSaveBlock1Ptr->mapLayoutId"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_QUEST_LOG_MON_COUNTS": {
+   "index": 16423,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:quest_log.c",
+     "note": "dynamic VarSet (partyCount << NUM_PC_COUNT_BITS"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_RENEWABLE_ITEM_STEP_COUNTER": {
+   "index": 16419,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:renewable_hidden_items.c",
+     "note": "dynamic VarSet var + 1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_FANCLUB_FAN_COUNTER": {
+   "index": 16440,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  },
+  "VAR_FANCLUB_LOSE_FAN_TIMER": {
+   "index": 16441,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:trainer_fan_club.c",
+     "note": "dynamic VarSet gSaveBlock2Ptr->playTimeHours"
+    },
+    {
+     "script": "C:trainer_fan_club.c",
+     "note": "dynamic VarSet gSaveBlock2Ptr->playTimeHours"
+    },
+    {
+     "script": "C:trainer_fan_club.c",
+     "note": "dynamic VarSet gSaveBlock2Ptr->playTimeHours"
+    },
+    {
+     "script": "C:trainer_fan_club.c",
+     "note": "dynamic VarSet timer + 12"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_1": {
+   "index": 16401,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:trainer_tower.c",
+     "note": "dynamic VarSet trainerGfx1"
+    },
+    {
+     "script": "C:trainer_tower.c",
+     "note": "dynamic VarSet trainerGfx1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_3": {
+   "index": 16403,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:trainer_tower.c",
+     "note": "dynamic VarSet trainerGfx2"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_OBJ_GFX_ID_2": {
+   "index": 16402,
+   "const_values": [],
+   "n_const_values": 0,
+   "copies": [],
+   "arithmetic": [
+    {
+     "script": "C:trainer_tower.c",
+     "note": "dynamic VarSet trainerGfx1"
+    }
+   ],
+   "set_only": false
+  },
+  "VAR_WONDER_NEWS_STEP_COUNTER": {
+   "index": 16424,
+   "const_values": [
+    0
+   ],
+   "n_const_values": 1,
+   "copies": [],
+   "arithmetic": [],
+   "set_only": true
+  }
+ },
+ "documented": {}
+}

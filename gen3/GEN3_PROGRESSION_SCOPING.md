@@ -398,3 +398,51 @@ genuinely independent optional content, exactly the Gen 1 conclusion at a
 larger scale (Gen 1: ~10^178; Emerald's floor alone is 10^278).  The
 remaining research (chain extraction via map-access reachability) tightens
 the upper bound toward ~10^300 but cannot change the astronomical character.
+
+
+---
+
+# Phase 5 status report — full cross-game coverage
+
+The pipeline ported cleanly to all three Gen 3 families (the FRLG/RS
+decompilations use the same modern macro-assembler script format —
+`VAR_MAP_SCENE_*` instead of `*_STATE` naming in FRLG was the only real
+adaptation).  Validation passed everywhere: the only real-save values outside
+extracted sets, in all six saves across all three families, are engine
+step-counters (happiness/poison/fan-club) — the expected counter class.
+
+| measure | Emerald | FireRed/LeafGreen | Ruby/Sapphire |
+|---|---|---|---|
+| script labels | 12,259 | 5,369 | ~8,000 |
+| flags written in scripts | 568 | 305 | 502 |
+| vars read but never script-written | 5 (engine-internal) | **0** | 5 (engine-internal) |
+| state machines | 54 | 36 | 44 |
+| recompute-derived flags | 27 | 5 | 15 |
+| trainer bits | 854 | 742 | 693 |
+| hidden items | ~70 | ~191 | ~98 |
+| **coarse upper bound** | **10^372** | **10^378** | **10^390** |
+| **independence floor** | **10^278** | **10^281** | **10^238** |
+
+## Cross-game conclusions
+
+1. **The answer is the same everywhere**: canonical glitchless progression
+   states number roughly 10^240–10^390 depending on game, dominated in every
+   case by the near-provably-independent optional content (trainer defeats,
+   hidden items).  Gen 1's ~10^178 fits the same pattern at smaller scale.
+2. **FRLG extraction is the cleanest ever measured**: zero vars read but
+   never script-written — the entire persistent-state surface is visible to
+   static analysis.
+3. **The derivation correction is small in every game** (5–27 flags) — the
+   engine-reads-visibility-directly architecture is shared across the series.
+4. RS has the largest upper bound despite being the oldest — its less
+   refactored design uses more independent story flags where Emerald
+   consolidated into var state machines.  Its floor is the lowest because
+   Emerald added trainers (Battle Frontier) and FRLG added Sevii Islands
+   content.
+
+The progression-counting research program for Gen 3 is complete to the same
+depth as Gen 1: validated extraction, structural negative results, and
+floor/ceiling bounds that pin the true count to within a range whose
+*lower* end is already astronomical.  Chain-extraction tightening (map-access
+reachability) remains available as future work but cannot change the
+character of the answer in any game.
