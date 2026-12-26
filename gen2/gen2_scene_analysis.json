@@ -1,0 +1,1761 @@
+{
+ "maps": {
+  "AzaleaTown": {
+   "n_scenes": 3,
+   "written_values": [
+    0,
+    1,
+    2
+   ],
+   "trigger_values": [
+    1,
+    2
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 2,
+    "2": 1,
+    "1": 1
+   }
+  },
+  "BattleTower1F": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 3,
+    "0": 2
+   }
+  },
+  "BattleTowerBattleRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "BattleTowerElevator": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "BattleTowerHallway": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "BrunosRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "BurnedTower1F": {
+   "n_scenes": 3,
+   "written_values": [
+    1,
+    2
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2,
+    "2": 1
+   }
+  },
+  "BurnedTowerB1F": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2
+   }
+  },
+  "CeruleanGym": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "CherrygroveCity": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "CianwoodCity": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2,
+    "0": 2
+   }
+  },
+  "Colosseum": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "DragonsDenB1F": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "DragonShrine": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "EcruteakGym": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "EcruteakPokecenter1F": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "EcruteakTinTowerEntrance": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2,
+    "0": 2
+   }
+  },
+  "ElmsLab": {
+   "n_scenes": 7,
+   "written_values": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "trigger_values": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "5": 1,
+    "6": 1,
+    "2": 4,
+    "3": 1
+   }
+  },
+  "FastShip1F": {
+   "n_scenes": 3,
+   "written_values": [
+    0,
+    1,
+    2
+   ],
+   "trigger_values": [
+    2
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "2": 1,
+    "0": 4,
+    "1": 2
+   }
+  },
+  "FastShipB1F": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "GoldenrodGym": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "GoldenrodMagnetTrainStation": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "GoldenrodPokecenter1F": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "GoldenrodUndergroundSwitchRoomEntrances": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2
+   }
+  },
+  "HallOfFame": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "IndigoPlateauPokecenter1F": {
+   "n_scenes": 1,
+   "written_values": [
+    0
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1
+   }
+  },
+  "KarensRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "KogasRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "LancesRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "MahoganyMart1F": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "MahoganyTown": {
+   "n_scenes": 2,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "MobileBattleRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "MobileTradeRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "MountMoon": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "MountMoonSquare": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "MrPokemonsHouse": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "NewBarkTown": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "OlivineCity": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2
+   }
+  },
+  "OlivinePort": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "PlayersHouse1F": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "Pokecenter2F": {
+   "n_scenes": 6,
+   "written_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "2": 2,
+    "5": 1,
+    "4": 1,
+    "0": 5,
+    "3": 1,
+    "1": 1
+   }
+  },
+  "PowerPlant": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 2,
+    "1": 1
+   }
+  },
+  "RadioTower5F": {
+   "n_scenes": 3,
+   "written_values": [
+    1,
+    2
+   ],
+   "trigger_values": [
+    0,
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "2": 1
+   }
+  },
+  "Route16Gate": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "Route17Route18Gate": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "Route25": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 2
+   }
+  },
+  "Route27": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "Route29": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 4
+   }
+  },
+  "Route32": {
+   "n_scenes": 3,
+   "written_values": [
+    1,
+    2
+   ],
+   "trigger_values": [
+    0,
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "2": 1,
+    "1": 1
+   }
+  },
+  "Route34IlexForestGate": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "Route35NationalParkGate": {
+   "n_scenes": 3,
+   "written_values": [
+    0,
+    2
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "2": 1
+   }
+  },
+  "Route36": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 2,
+    "1": 1
+   }
+  },
+  "Route36NationalParkGate": {
+   "n_scenes": 3,
+   "written_values": [
+    0,
+    2
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "2": 1
+   }
+  },
+  "Route42": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 2
+   }
+  },
+  "Route43Gate": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 4
+   }
+  },
+  "RuinsOfAlphAerodactylChamber": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "RuinsOfAlphHoOhChamber": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "RuinsOfAlphInnerChamber": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 4,
+    "0": 1
+   }
+  },
+  "RuinsOfAlphKabutoChamber": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "RuinsOfAlphOmanyteChamber": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "RuinsOfAlphOutside": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    1
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "RuinsOfAlphResearchCenter": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "SaffronMagnetTrainStation": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "SproutTower3F": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2
+   }
+  },
+  "TeamRocketBaseB1F": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "TeamRocketBaseB2F": {
+   "n_scenes": 4,
+   "written_values": [
+    1,
+    2,
+    3
+   ],
+   "trigger_values": [
+    0,
+    1,
+    2
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "2": 1,
+    "1": 1,
+    "3": 1
+   }
+  },
+  "TeamRocketBaseB3F": {
+   "n_scenes": 4,
+   "written_values": [
+    1,
+    2,
+    3
+   ],
+   "trigger_values": [
+    1,
+    2
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "2": 1,
+    "3": 1
+   }
+  },
+  "TimeCapsule": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "TinTower1F": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "TradeCenter": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "TrainerHouseB1F": {
+   "n_scenes": 1,
+   "written_values": [],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {}
+  },
+  "VermilionPort": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1,
+    "0": 1
+   }
+  },
+  "VictoryRoad": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 2
+   }
+  },
+  "VictoryRoadGate": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  },
+  "WillsRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    0,
+    1
+   ],
+   "trigger_values": [],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "0": 1,
+    "1": 1
+   }
+  },
+  "WiseTriosRoom": {
+   "n_scenes": 2,
+   "written_values": [
+    1
+   ],
+   "trigger_values": [
+    0
+   ],
+   "read_values": [],
+   "table_values": [
+    0,
+    1
+   ],
+   "unresolved_consts": [],
+   "writes_per_value": {
+    "1": 1
+   }
+  }
+ },
+ "problems": [],
+ "cross_map_writes": [
+  {
+   "map": "BATTLE_TOWER_BATTLE_ROOM",
+   "value_const": "SCENE_BATTLETOWERBATTLEROOM_ENTER",
+   "script": "Script_WalkToBattleTowerElevator",
+   "cross_map": true
+  },
+  {
+   "map": "BATTLE_TOWER_ELEVATOR",
+   "value_const": "SCENE_BATTLETOWERELEVATOR_ENTER",
+   "script": "Script_WalkToBattleTowerElevator",
+   "cross_map": true
+  },
+  {
+   "map": "BATTLE_TOWER_HALLWAY",
+   "value_const": "SCENE_BATTLETOWERHALLWAY_ENTER",
+   "script": "Script_WalkToBattleTowerElevator",
+   "cross_map": true
+  },
+  {
+   "map": "ECRUTEAK_GYM",
+   "value_const": "SCENE_ECRUTEAKGYM_NOOP",
+   "script": "ReleaseTheBeasts",
+   "cross_map": true
+  },
+  {
+   "map": "CIANWOOD_CITY",
+   "value_const": "SCENE_CIANWOODCITY_SUICUNE_AND_EUSINE",
+   "script": "ReleaseTheBeasts",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_25",
+   "value_const": "SCENE_ROUTE25_MISTYS_DATE",
+   "script": "CeruleanGymGruntRunsOutScript",
+   "cross_map": true
+  },
+  {
+   "map": "POWER_PLANT",
+   "value_const": "SCENE_POWERPLANT_NOOP",
+   "script": "CeruleanGymGruntRunsOutScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_42",
+   "value_const": "SCENE_ROUTE42_SUICUNE",
+   "script": "CianwoodCitySuicuneAndEusine",
+   "cross_map": true
+  },
+  {
+   "map": "POKECENTER_2F",
+   "value_const": "SCENE_POKECENTER2F_LEAVE_COLOSSEUM",
+   "script": "ColosseumPreparePokecenter2FCallback",
+   "cross_map": true
+  },
+  {
+   "map": "POKECENTER_2F",
+   "value_const": "SCENE_POKECENTER2F_LEAVE_COLOSSEUM",
+   "script": "ColosseumInitializeAndPreparePokecenter2FScript",
+   "cross_map": true
+  },
+  {
+   "map": "DRAGONS_DEN_B1F",
+   "value_const": "SCENE_DRAGONSDENB1F_CLAIR_GIVES_TM",
+   "script": "DragonShrineTakeTestScript",
+   "cross_map": true
+  },
+  {
+   "map": "ECRUTEAK_TIN_TOWER_ENTRANCE",
+   "value_const": "SCENE_ECRUTEAKTINTOWERENTRANCE_NOOP",
+   "script": "EcruteakGymMortyScript",
+   "cross_map": true
+  },
+  {
+   "map": "NEW_BARK_TOWN",
+   "value_const": "SCENE_NEWBARKTOWN_NOOP",
+   "script": "ElmDirectionsScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_29",
+   "value_const": "SCENE_ROUTE29_CATCH_TUTORIAL",
+   "script": "ElmAfterTheftScript",
+   "cross_map": true
+  },
+  {
+   "map": "VERMILION_PORT",
+   "value_const": "SCENE_VERMILIONPORT_LEAVE_SHIP",
+   "script": "FastShip1FSailor1Script",
+   "cross_map": true
+  },
+  {
+   "map": "OLIVINE_PORT",
+   "value_const": "SCENE_OLIVINEPORT_LEAVE_SHIP",
+   "script": "FastShip1FSailor1Script",
+   "cross_map": true
+  },
+  {
+   "map": "FAST_SHIP_B1F",
+   "value_const": "SCENE_FASTSHIPB1F_NOOP",
+   "script": "FastShipLazySailorScript",
+   "cross_map": true
+  },
+  {
+   "map": "FAST_SHIP_1F",
+   "value_const": "SCENE_FASTSHIP1F_NOOP",
+   "script": "SSAquaGranddaughterBefore",
+   "cross_map": true
+  },
+  {
+   "map": "FAST_SHIP_1F",
+   "value_const": "SCENE_FASTSHIP1F_NOOP",
+   "script": "SSAquaGrandpa",
+   "cross_map": true
+  },
+  {
+   "map": "BURNED_TOWER_1F",
+   "value_const": "SCENE_BURNEDTOWER1F_RIVAL_BATTLE",
+   "script": "UndergroundRivalBattleScript",
+   "cross_map": true
+  },
+  {
+   "map": "SPROUT_TOWER_3F",
+   "value_const": "SCENE_SPROUTTOWER3F_NOOP",
+   "script": "HallOfFameEnterScript",
+   "cross_map": true
+  },
+  {
+   "map": "WILLS_ROOM",
+   "value_const": "SCENE_WILLSROOM_LOCK_DOOR",
+   "script": "IndigoPlateauPokecenter1FPrepareElite4Callback",
+   "cross_map": true
+  },
+  {
+   "map": "KOGAS_ROOM",
+   "value_const": "SCENE_KOGASROOM_LOCK_DOOR",
+   "script": "IndigoPlateauPokecenter1FPrepareElite4Callback",
+   "cross_map": true
+  },
+  {
+   "map": "BRUNOS_ROOM",
+   "value_const": "SCENE_BRUNOSROOM_LOCK_DOOR",
+   "script": "IndigoPlateauPokecenter1FPrepareElite4Callback",
+   "cross_map": true
+  },
+  {
+   "map": "KARENS_ROOM",
+   "value_const": "SCENE_KARENSROOM_LOCK_DOOR",
+   "script": "IndigoPlateauPokecenter1FPrepareElite4Callback",
+   "cross_map": true
+  },
+  {
+   "map": "LANCES_ROOM",
+   "value_const": "SCENE_LANCESROOM_LOCK_DOOR",
+   "script": "IndigoPlateauPokecenter1FPrepareElite4Callback",
+   "cross_map": true
+  },
+  {
+   "map": "HALL_OF_FAME",
+   "value_const": "SCENE_HALLOFFAME_ENTER",
+   "script": "IndigoPlateauPokecenter1FPrepareElite4Callback",
+   "cross_map": true
+  },
+  {
+   "map": "AZALEA_TOWN",
+   "value_const": "SCENE_AZALEATOWN_KURT_RETURNS_GS_BALL",
+   "script": "Kurt1",
+   "cross_map": true
+  },
+  {
+   "map": "MAHOGANY_MART_1F",
+   "value_const": "SCENE_MAHOGANYMART1F_LANCE_UNCOVERS_STAIRS",
+   "script": "LakeOfRageLanceScript",
+   "cross_map": true
+  },
+  {
+   "map": "POKECENTER_2F",
+   "value_const": "SCENE_POKECENTER2F_LEAVE_MOBILE_BATTLE_ROOM",
+   "script": "MobileBattleRoomInitializeAndPreparePokecenter2FScript",
+   "cross_map": true
+  },
+  {
+   "map": "POKECENTER_2F",
+   "value_const": "SCENE_POKECENTER2F_LEAVE_MOBILE_TRADE_ROOM",
+   "script": "MobileTradeRoomInitializeAndPreparePokecenter2FScript",
+   "cross_map": true
+  },
+  {
+   "map": "CHERRYGROVE_CITY",
+   "value_const": "SCENE_CHERRYGROVECITY_MEET_RIVAL",
+   "script": "MrPokemonsHouse_OakScript",
+   "cross_map": true
+  },
+  {
+   "map": "ELMS_LAB",
+   "value_const": "SCENE_ELMSLAB_MEET_OFFICER",
+   "script": "MrPokemonsHouse_OakScript",
+   "cross_map": true
+  },
+  {
+   "map": "FAST_SHIP_1F",
+   "value_const": "SCENE_FASTSHIP1F_ENTER_SHIP",
+   "script": "OlivinePortSailorAtGangwayScript",
+   "cross_map": true
+  },
+  {
+   "map": "TRADE_CENTER",
+   "value_const": "SCENE_TRADECENTER_INITIALIZE",
+   "script": "Script_LeftCableTradeCenter",
+   "cross_map": true
+  },
+  {
+   "map": "MOBILE_TRADE_ROOM",
+   "value_const": "SCENE_MOBILETRADEROOM_INITIALIZE",
+   "script": "Script_LeftMobileTradeRoom",
+   "cross_map": true
+  },
+  {
+   "map": "COLOSSEUM",
+   "value_const": "SCENE_COLOSSEUM_INITIALIZE",
+   "script": "Script_LeftCableColosseum",
+   "cross_map": true
+  },
+  {
+   "map": "MOBILE_BATTLE_ROOM",
+   "value_const": "SCENE_MOBILEBATTLEROOM_INITIALIZE",
+   "script": "Script_LeftMobileBattleRoom",
+   "cross_map": true
+  },
+  {
+   "map": "TIME_CAPSULE",
+   "value_const": "SCENE_TIMECAPSULE_INITIALIZE",
+   "script": "Script_LeftTimeCapsule",
+   "cross_map": true
+  },
+  {
+   "map": "CERULEAN_GYM",
+   "value_const": "SCENE_CERULEANGYM_GRUNT_RUNS_OUT",
+   "script": "PowerPlantManager",
+   "cross_map": true
+  },
+  {
+   "map": "ECRUTEAK_TIN_TOWER_ENTRANCE",
+   "value_const": "SCENE_ECRUTEAKTINTOWERENTRANCE_SAGE_BLOCKS",
+   "script": "RadioTower5FRocketBossScript",
+   "cross_map": true
+  },
+  {
+   "map": "CIANWOOD_CITY",
+   "value_const": "SCENE_CIANWOODCITY_SUICUNE_AND_EUSINE",
+   "script": "Route36SuicuneScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_36",
+   "value_const": "SCENE_ROUTE36_SUICUNE",
+   "script": "Route42SuicuneScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_43_GATE",
+   "value_const": "SCENE_ROUTE43GATE_ROCKET_SHAKEDOWN",
+   "script": "Route43CheckIfRocketsScene",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_43_GATE",
+   "value_const": "SCENE_ROUTE43GATE_NOOP",
+   "script": "Route43CheckIfRocketsScene",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_43",
+   "value_const": "0",
+   "script": "Route43GateCheckIfRocketsCallback",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_43",
+   "value_const": "1",
+   "script": "Route43GateCheckIfRocketsCallback",
+   "cross_map": true
+  },
+  {
+   "map": "RUINS_OF_ALPH_INNER_CHAMBER",
+   "value_const": "SCENE_RUINSOFALPHINNERCHAMBER_STRANGE_PRESENCE",
+   "script": "RuinsOfAlphAerodactylChamberPuzzle",
+   "cross_map": true
+  },
+  {
+   "map": "RUINS_OF_ALPH_INNER_CHAMBER",
+   "value_const": "SCENE_RUINSOFALPHINNERCHAMBER_STRANGE_PRESENCE",
+   "script": "RuinsOfAlphHoOhChamberPuzzle",
+   "cross_map": true
+  },
+  {
+   "map": "RUINS_OF_ALPH_INNER_CHAMBER",
+   "value_const": "SCENE_RUINSOFALPHINNERCHAMBER_STRANGE_PRESENCE",
+   "script": "RuinsOfAlphKabutoChamberPuzzle",
+   "cross_map": true
+  },
+  {
+   "map": "RUINS_OF_ALPH_INNER_CHAMBER",
+   "value_const": "SCENE_RUINSOFALPHINNERCHAMBER_STRANGE_PRESENCE",
+   "script": "RuinsOfAlphOmanyteChamberPuzzle",
+   "cross_map": true
+  },
+  {
+   "map": "RUINS_OF_ALPH_RESEARCH_CENTER",
+   "value_const": "SCENE_RUINSOFALPHRESEARCHCENTER_GET_UNOWN_DEX",
+   "script": "RuinsOfAlphOutsideScientistSceneContinue",
+   "cross_map": true
+  },
+  {
+   "map": "AZALEA_TOWN",
+   "value_const": "SCENE_AZALEATOWN_RIVAL_BATTLE",
+   "script": "TrainerGruntM1",
+   "cross_map": true
+  },
+  {
+   "map": "POKECENTER_2F",
+   "value_const": "SCENE_POKECENTER2F_LEAVE_TIME_CAPSULE",
+   "script": "TimeCapsuleInitializeAndPreparePokecenter2FScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_42",
+   "value_const": "SCENE_ROUTE42_NOOP",
+   "script": "TinTower1FSuicuneBattleScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_36",
+   "value_const": "SCENE_ROUTE36_NOOP",
+   "script": "TinTower1FSuicuneBattleScript",
+   "cross_map": true
+  },
+  {
+   "map": "CIANWOOD_CITY",
+   "value_const": "SCENE_CIANWOODCITY_NOOP",
+   "script": "TinTower1FSuicuneBattleScript",
+   "cross_map": true
+  },
+  {
+   "map": "POKECENTER_2F",
+   "value_const": "SCENE_POKECENTER2F_LEAVE_TRADE_CENTER",
+   "script": "TradeCenterInitializeAndPreparePokecenter2FScript",
+   "cross_map": true
+  },
+  {
+   "map": "FAST_SHIP_1F",
+   "value_const": "SCENE_FASTSHIP1F_ENTER_SHIP",
+   "script": "VermilionPortSailorAtGangwayScript",
+   "cross_map": true
+  },
+  {
+   "map": "ELMS_LAB",
+   "value_const": "SCENE_ELMSLAB_NOOP",
+   "script": "VioletGymFalknerScript",
+   "cross_map": true
+  },
+  {
+   "map": "ROUTE_32",
+   "value_const": "SCENE_ROUTE32_OFFER_SLOWPOKETAIL",
+   "script": "VioletPokecenter1F_ElmsAideScript",
+   "cross_map": true
+  }
+ ]
+}
